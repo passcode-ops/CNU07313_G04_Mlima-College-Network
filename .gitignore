@@ -1,0 +1,7 @@
+*.pkt
+*.key
+*.pem
+*.kdbx
+*.env
+vault/
+secrets/
