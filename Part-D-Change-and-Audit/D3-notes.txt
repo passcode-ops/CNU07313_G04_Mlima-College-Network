@@ -1,0 +1,11 @@
+CHG-0003 implementation notes (planned window 2026-12-15 06:00-08:30; actual work done on 2026-12-13)
+S0 done  2026-12-13 08:45  Pre-change baseline: configs committed, tag pre-CHG-0003, core before-screenshots (VLAN 50 absent, Gi1/0/5 free)
+S1 done  2026-12-13 08:52  VLAN 50 LABD and Vlan50 SVI 10.10.50.1 created. V1 pass. V2 partial (SVI down/down until trunk is up)
+S2 done  2026-12-13 09:02  Gi1/0/5 trunk, native 99, allowed 50,99. Config verified. Port down until ASW-05 is cabled
+S3 done  2026-12-13 09:14  DHCP pool LABD (VLAN 50) 10.10.50.11, 30 users, gateway 10.10.50.1, DNS 10.10.30.10. DNS A record asw-05.mlima.local = 10.10.99.15. Start IP corrected from .1 to .11 after review.
+V9 pass  2026-12-13 09:30  ASW-05 NTP synchronised (stratum 2, ref 10.10.30.10), syslog to 10.10.30.10 up. Early native VLAN mismatch messages cleared once ASW-05 was configured. PT clock differs from real time.
+V8 pass   2026-12-13 11:30  Core ping and SSH to ASW-05 (10.10.99.15) succeed
+V10 pass  2026-12-13 12:07  VLAN 10 and VLAN 20 PCs reach DNS01 (10.10.30.10), TTL 127. Core route table gains only Vlan50 connected/local routes (12 to 14 subnets)
+V10 pass  2026-12-13 12:13  VLAN 10 PC renewed 10.10.10.12, VLAN 20 PC renewed 10.10.20.18; both reach 10.10.30.10
+V11 pass  2026-12-13 12:20  ASW-05 running-config matches the S5 plan; deviations from golden baseline: no VLAN 40, no AP ports, Fa0/21-24 unused
+GO decision  2026-12-13 12:30  V1 to V11 all passed. Rollback not needed
