@@ -1,0 +1,120 @@
+MLIMA-ASW-05#show ntp status 
+Clock is synchronized, stratum 2, reference is 10.10.30.10
+nominal freq is 250.0000 Hz, actual freq is 249.9990 Hz, precision is 2**24
+reference time is FFFFFFFFEE96B1BE.00000324 (7:41:50.804 UTC Thu Dec 10 2026)
+clock offset is 4.00 msec, root delay is 28.00  msec
+root dispersion is 159.01 msec, peer dispersion is 0.12 msec.
+loopfilter state is 'CTRL' (Normal Controlled Loop), drift is - 0.000001193 s/s system poll interval is 4, last update was 13 sec ago.
+MLIMA-ASW-05#show logging
+Syslog logging: enabled (0 messages dropped, 0 messages rate-limited,
+          0 flushes, 0 overruns, xml disabled, filtering disabled)
+
+No Active Message Discriminator.
+
+
+No Inactive Message Discriminator.
+
+
+    Console logging: level debugging, 45 messages logged, xml disabled,
+          filtering disabled
+    Monitor logging: level debugging, 45 messages logged, xml disabled,
+          filtering disabled
+    Buffer logging:  level debugging, 0 messages logged, xml disabled,
+          filtering disabled
+
+    Logging Exception size (4096 bytes) 
+    Count and timestamp logging messages: disabled
+    Persistent logging: disabled
+
+No active filter modules.
+
+ESM: 0 messages dropped
+    Trap logging: level informational, 45 message lines logged
+        Logging to 10.10.30.10  (udp port 514,  audit disabled,
+             authentication disabled, encryption disabled, link up),
+             29 message lines logged,
+             0 message lines rate-limited,
+             0 message lines dropped-by-MD,
+             xml disabled, sequence number disabled
+             filtering disabled
+
+Log Buffer (4096 bytes):
+
+
+*Mar 01, 00:01:14.011: %CDP-4-NATIVE_VLAN_MISMATCH: Native VLAN mismatch discovered on GigabitEthernet0/1 (1), with MLIMA-CORE-01 GigabitEthernet1/0/5 (99).
+
+*Mar 01, 00:02:14.022: %CDP-4-NATIVE_VLAN_MISMATCH: Native VLAN mismatch discovered on GigabitEthernet0/1 (1), with MLIMA-CORE-01 GigabitEthernet1/0/5 (99).
+
+*Mar 01, 00:03:14.033: %CDP-4-NATIVE_VLAN_MISMATCH: Native VLAN mismatch discovered on GigabitEthernet0/1 (1), with MLIMA-CORE-01 GigabitEthernet1/0/5 (99).
+
+*Mar 01, 00:04:14.044: %CDP-4-NATIVE_VLAN_MISMATCH: Native VLAN mismatch discovered on GigabitEthernet0/1 (1), with MLIMA-CORE-01 GigabitEthernet1/0/5 (99).
+
+*Mar 01, 00:05:14.055: %CDP-4-NATIVE_VLAN_MISMATCH: Native VLAN mismatch discovered on GigabitEthernet0/1 (1), with MLIMA-CORE-01 GigabitEthernet1/0/5 (99).
+
+*Mar 01, 00:06:25.066: SPANTREE-2-UNBLOCK_CONSIST_PORT: Unblocking GigabitEthernet0/1 on VLAN0099. Port consistency restored.
+
+
+*Mar 01, 00:06:25.066: SPANTREE-2-UNBLOCK_CONSIST_PORT: Unblocking GigabitEthernet0/1 on VLAN0001. Port consistency restored.
+
+
+*Mar 01, 00:07:24.077: %LINK-5-CHANGED: Interface Vlan99, changed state to up
+
+*Mar 01, 00:07:24.077: %LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan99, changed state to up
+
+*Mar 01, 00:08:39.088: SYS-5-CONFIG_I: Configured from console by console
+
+*Mar 01, 00:08:39.088:  %SYS-6-LOGGINGHOST_STARTSTOP: Logging to host 10.10.30.10 port 514 started - CLI initiated
+
+*Dec 10, 06:54:01.5454: SYS-5-CONFIG_I: Configured from console by console
+
+*Dec 10, 07:17:53.1717: %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:17:53.1717: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:18:12.1818: %LINK-5-CHANGED: Interface FastEthernet0/10, changed state to up
+
+*Dec 10, 07:18:12.1818: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/10, changed state to up
+
+*Dec 10, 07:18:19.1818: %LINK-5-CHANGED: Interface FastEthernet0/20, changed state to up
+
+*Dec 10, 07:18:19.1818: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/20, changed state to up
+
+*Dec 10, 07:29:45.2929: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+
+*Dec 10, 07:29:45.2929: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+
+*Dec 10, 07:29:46.2929: %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:29:46.2929: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:30:12.3030: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+
+*Dec 10, 07:30:12.3030: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+
+*Dec 10, 07:30:17.3030: %LINK-3-UPDOWN: Interface FastEthernet0/10, changed state to down
+
+*Dec 10, 07:30:17.3030: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/10, changed state to down
+
+*Dec 10, 07:30:22.3030: %LINK-3-UPDOWN: Interface FastEthernet0/20, changed state to down
+
+*Dec 10, 07:30:22.3030: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/20, changed state to down
+
+*Dec 10, 07:30:26.3030: %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:30:26.3030: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:30:48.3030: %LINK-5-CHANGED: Interface FastEthernet0/10, changed state to up
+
+*Dec 10, 07:30:48.3030: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/10, changed state to up
+
+*Dec 10, 07:31:08.3131: %LINK-5-CHANGED: Interface FastEthernet0/20, changed state to up
+
+*Dec 10, 07:31:08.3131: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/20, changed state to up
+
+*Dec 10, 07:31:27.3131: %LINK-3-UPDOWN: Interface FastEthernet0/1, changed state to down
+
+*Dec 10, 07:31:27.3131: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to down
+
+*Dec 10, 07:31:31.3131: %LINK-5-CHANGED: Interface FastEthernet0/1, changed state to up
+
+*Dec 10, 07:31:31.3131: %LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/1, changed state to up
