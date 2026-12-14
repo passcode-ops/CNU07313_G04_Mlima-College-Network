@@ -1,16 +1,16 @@
-<mxfile host="Electron" pages="5">
+<mxfile host="Electron" pages="8">
   <diagram id="p1" name="A3-1 Administration Block Plan">
-    <mxGraphModel dx="4133" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="4174" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p1_title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Administration Block Floor Plan" vertex="1">
           <mxGeometry height="42" width="1100" x="20" y="10" as="geometry" />
         </mxCell>
-        <mxCell id="p1_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="Administration Block (2 floors): Server Room (MDF), Administration Offices (40 staff computers), access switch MLIMA-ASW-01 and wireless access points&amp;nbsp;" vertex="1">
+        <mxCell id="p1_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Administration Block (2 floors): Server Room (MDF), Administration Offices (40 staff computers), access switch MLIMA-ASW-01 and wireless access points&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="1140" x="20" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="p1_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="Mlima College · A3 Sheet 1 of 5" vertex="1">
+        <mxCell id="p1_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Mlima College · A3 Sheet 1 of 5&lt;/font&gt;" vertex="1">
           <mxGeometry height="36" width="440" x="1180" y="20" as="geometry" />
         </mxCell>
         <mxCell id="p1_isp" parent="1" style="ellipse;shape=cloud;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontSize=13;fontStyle=1;" value="ISP" vertex="1">
@@ -264,37 +264,37 @@
         <mxCell id="p1_lg_router" parent="p1_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.router;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="44" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_router" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Router" vertex="1">
+        <mxCell id="p1_lt_router" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Router&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="44" as="geometry" />
         </mxCell>
         <mxCell id="p1_lg_firewall" parent="p1_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.firewall;fillColor=#f8cecc;strokeColor=#b85450;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="84" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_firewall" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Firewall" vertex="1">
+        <mxCell id="p1_lt_firewall" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Firewall&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="84" as="geometry" />
         </mxCell>
         <mxCell id="p1_lg_server" parent="p1_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.server;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_server" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Server equipment" vertex="1">
+        <mxCell id="p1_lt_server" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;Server equipment&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="124" as="geometry" />
         </mxCell>
         <mxCell id="p1_lg_switch" parent="p1_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="164" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_switch" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Network connection point (switch)" vertex="1">
+        <mxCell id="p1_lt_switch" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;Network connection point (switch)&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="164" as="geometry" />
         </mxCell>
         <mxCell id="p1_lg_pc" parent="p1_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="204" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_pc" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Staff or student computer" vertex="1">
+        <mxCell id="p1_lt_pc" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Staff or student computer&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="204" as="geometry" />
         </mxCell>
         <mxCell id="p1_lg_ap" parent="p1_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.wireless_hub;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="244" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_ap" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Wireless access point (Wi-Fi)" vertex="1">
+        <mxCell id="p1_lt_ap" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;Wireless access point (Wi-Fi)&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="244" as="geometry" />
         </mxCell>
         <mxCell id="p1_ll_blue" edge="1" parent="p1_leg" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;">
@@ -303,7 +303,7 @@
             <mxPoint x="59" y="299" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p1_lt_blue" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Blue line = Fibre optic cable" vertex="1">
+        <mxCell id="p1_lt_blue" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Blue line = Fibre optic cable&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="284" as="geometry" />
         </mxCell>
         <mxCell id="p1_ll_black" edge="1" parent="p1_leg" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;">
@@ -312,11 +312,11 @@
             <mxPoint x="59" y="339" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p1_lt_black" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Black line = Ethernet cable (Cat6A)" vertex="1">
+        <mxCell id="p1_lt_black" parent="p1_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Black line = Ethernet cable (Cat6A)&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="324" as="geometry" />
         </mxCell>
-        <mxCell id="p1_lt_note" parent="p1_leg" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="8 Wi-Fi access points campus-wide: Administration 2 · Library 2 · Ground Floor 2 · First Floor 2. AP positions are approximate; dashed circles show typical coverage." vertex="1">
-          <mxGeometry height="50" width="410" x="15" y="368" as="geometry" />
+        <mxCell id="p1_lt_note" parent="p1_leg" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;8 Wi-Fi access points campus-wide: Administration 2 · Library 2 · Ground Floor 2 · First Floor 2. AP positions are approximate; dashed circles show typical coverage.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="410" x="15" y="340" as="geometry" />
         </mxCell>
         <mxCell id="p1_tb_title" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;: Administration Block Floor Plan" vertex="1">
           <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
@@ -324,13 +324,13 @@
         <mxCell id="p1_tb_author" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
         </mxCell>
-        <mxCell id="p1_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.1" vertex="1">
+        <mxCell id="p1_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
           <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p1_tb_date" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
           <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p1_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-1 · Sheet 1 of 5" vertex="1">
+        <mxCell id="p1_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-1 · Sheet 1 of 8" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p1_rk" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;fillColor=#f5f5f5;strokeColor=#333333;verticalAlign=top;fontSize=11;" value="42U Rack" vertex="1">
@@ -363,21 +363,24 @@
         <mxCell id="p1_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;EQUIPMENT REGISTER (per Part B inventory)&lt;br&gt;MLIMA-EDGE-01: Nexalink NL-RX2200 | S/N NX-EDGE-26001&lt;br&gt;MLIMA-FW-01: Asterion AF-500 | S/N AS-FW-26002&lt;br&gt;MLIMA-CORE-01: Nexalink NL-CS48X | S/N NX-CORE-26003&lt;br&gt;MLIMA-ASW-01: Nexalink NL-AS48P | S/N NX-ASW-26004&lt;br&gt;DHCP/DNS: ByteForge BF-SR2U-32 | S/N BF-DNS-26008&lt;br&gt;File Server: ByteForge BF-SR2U-32 | S/N BF-FS-26009&lt;br&gt;UPS: VoltHarbor VH-6KRT | S/N VH-UPS-26019&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="175" width="440" x="1175" y="610" as="geometry" />
         </mxCell>
-      <mxCell id="rev_hist" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · no change to this sheet (file revision)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="900" height="16" as="geometry" /></mxCell></root>
+        <mxCell id="rev_hist" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · no change to this sheet (file revision) &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheets 6 to 8 added (site plan, WAN diagram, Lab C plan); sheet total now 8" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+      </root>
     </mxGraphModel>
   </diagram>
   <diagram id="p2" name="A3-2 Library Floor Plan">
-    <mxGraphModel dx="2479" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p2_title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Library Floor Plan" vertex="1">
           <mxGeometry height="42" width="1100" x="20" y="10" as="geometry" />
         </mxCell>
-        <mxCell id="p2_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="Library computers, IDF access switch MLIMA-ASW-02, wireless access points and fibre uplink to the MDF&amp;nbsp;" vertex="1">
+        <mxCell id="p2_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Library computers, IDF access switch MLIMA-ASW-02, wireless access points and fibre uplink to the MDF&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="1140" x="20" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="p2_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="Mlima College · A3 Sheet 2 of 5" vertex="1">
+        <mxCell id="p2_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Mlima College · A3 Sheet 2 of 5&lt;/font&gt;" vertex="1">
           <mxGeometry height="36" width="440" x="1180" y="20" as="geometry" />
         </mxCell>
         <mxCell id="p2_bld" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fafafa;strokeColor=#333333;strokeWidth=6;fontSize=14;fontStyle=1;align=center;verticalAlign=top;" value="" vertex="1">
@@ -565,33 +568,36 @@
         <mxCell id="p2_tb_author" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
         </mxCell>
-        <mxCell id="p2_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.1" vertex="1">
+        <mxCell id="p2_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
           <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p2_tb_date" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
           <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p2_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-2 · Sheet 2 of 5" vertex="1">
+        <mxCell id="p2_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-2 · Sheet 2 of 8" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p2_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;EQUIPMENT REGISTER (per Part B inventory)&lt;br&gt;MLIMA-ASW-02: Nexalink NL-AS48P | S/N NX-ASW-26005&lt;br&gt;AP-L1: Nexalink NX-AP6E | S/N NX-AP-26012&lt;br&gt;AP-L2: Nexalink NX-AP6E | S/N NX-AP-26013&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="120" width="430" x="1185" y="480" as="geometry" />
         </mxCell>
-      <mxCell id="rev_hist" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · no change to this sheet (file revision)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="900" height="16" as="geometry" /></mxCell></root>
+        <mxCell id="rev_hist" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · no change to this sheet (file revision) &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheets 6 to 8 added (site plan, WAN diagram, Lab C plan); sheet total now 8" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+      </root>
     </mxGraphModel>
   </diagram>
   <diagram id="p3" name="A3-3 Teaching Ground Floor">
-    <mxGraphModel dx="2479" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p3_title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Teaching Block Ground Floor Plan" vertex="1">
           <mxGeometry height="42" width="1100" x="20" y="10" as="geometry" />
         </mxCell>
-        <mxCell id="p3_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="Computer Lab A, Computer Lab B, student computers (250 campus-wide across Labs A, B and C), access switch MLIMA-ASW-03 and wireless access points&amp;nbsp;" vertex="1">
+        <mxCell id="p3_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Computer Lab A, Computer Lab B, student computers (250 campus-wide across Labs A, B and C), access switch MLIMA-ASW-03 and wireless access points&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="1140" x="20" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="p3_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="Mlima College · A3 Sheet 3 of 5" vertex="1">
+        <mxCell id="p3_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Mlima College · A3 Sheet 3 of 5&lt;/font&gt;" vertex="1">
           <mxGeometry height="36" width="440" x="1180" y="20" as="geometry" />
         </mxCell>
         <mxCell id="p3_bld" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fafafa;strokeColor=#333333;strokeWidth=6;fontSize=14;fontStyle=1;align=center;verticalAlign=top;" value="" vertex="1">
@@ -872,33 +878,36 @@
         <mxCell id="p3_tb_author" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
         </mxCell>
-        <mxCell id="p3_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.1" vertex="1">
+        <mxCell id="p3_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
           <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p3_tb_date" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
           <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p3_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-3 · Sheet 3 of 5" vertex="1">
+        <mxCell id="p3_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-3 · Sheet 3 of 8" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p3_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;EQUIPMENT REGISTER (per Part B inventory)&lt;br&gt;MLIMA-ASW-03: Nexalink NL-AS48P | S/N NX-ASW-26006&lt;br&gt;AP-G1: Nexalink NX-AP6E | S/N NX-AP-26014&lt;br&gt;AP-G2: Nexalink NX-AP6E | S/N NX-AP-26015&lt;br&gt;Rack T0, U8 (IDF-T0), per Part B inventory.&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="120" width="430" x="1175" y="475" as="geometry" />
         </mxCell>
-      <mxCell id="rev_hist" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · no change to this sheet (file revision)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="900" height="16" as="geometry" /></mxCell></root>
+        <mxCell id="rev_hist" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · no change to this sheet (file revision) &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheets 6 to 8 added (site plan, WAN diagram, Lab C plan); sheet total now 8" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+      </root>
     </mxGraphModel>
   </diagram>
   <diagram id="p4" name="A3-4 Teaching First Floor">
-    <mxGraphModel dx="2479" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p4_title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Teaching Block First Floor Plan" vertex="1">
           <mxGeometry height="42" width="1100" x="20" y="10" as="geometry" />
         </mxCell>
-        <mxCell id="p4_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="Computer Lab C, student computers (250 campus-wide across Labs A, B and C), access switch MLIMA-ASW-04 and wireless access points&amp;nbsp;" vertex="1">
+        <mxCell id="p4_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Computer Lab C, student computers (250 campus-wide across Labs A, B and C), access switch MLIMA-ASW-04 and wireless access points&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="1140" x="20" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="p4_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="Mlima College · A3 Sheet 4 of 5" vertex="1">
+        <mxCell id="p4_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Mlima College · A3 Sheet 4 of 5&lt;/font&gt;" vertex="1">
           <mxGeometry height="36" width="440" x="1180" y="20" as="geometry" />
         </mxCell>
         <mxCell id="p4_bld" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fafafa;strokeColor=#333333;strokeWidth=6;fontSize=14;fontStyle=1;align=center;verticalAlign=top;" value="" vertex="1">
@@ -1101,25 +1110,25 @@
         <mxCell id="p4_lg_server" parent="p4_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.server;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="44" as="geometry" />
         </mxCell>
-        <mxCell id="p4_lt_server" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Server equipment" vertex="1">
+        <mxCell id="p4_lt_server" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Server equipment&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="44" as="geometry" />
         </mxCell>
         <mxCell id="p4_lg_switch" parent="p4_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="84" as="geometry" />
         </mxCell>
-        <mxCell id="p4_lt_switch" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Network connection point (switch)" vertex="1">
+        <mxCell id="p4_lt_switch" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Network connection point (switch)&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="84" as="geometry" />
         </mxCell>
         <mxCell id="p4_lg_pc" parent="p4_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="124" as="geometry" />
         </mxCell>
-        <mxCell id="p4_lt_pc" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Staff or student computer" vertex="1">
+        <mxCell id="p4_lt_pc" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;Staff or student computer&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="124" as="geometry" />
         </mxCell>
         <mxCell id="p4_lg_ap" parent="p4_leg" style="html=1;strokeWidth=2;shape=mxgraph.networks.wireless_hub;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
           <mxGeometry height="30" width="44" x="15" y="164" as="geometry" />
         </mxCell>
-        <mxCell id="p4_lt_ap" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Wireless access point (Wi-Fi)" vertex="1">
+        <mxCell id="p4_lt_ap" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Wireless access point (Wi-Fi)&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="164" as="geometry" />
         </mxCell>
         <mxCell id="p4_ll_blue" edge="1" parent="p4_leg" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;">
@@ -1128,7 +1137,7 @@
             <mxPoint x="59" y="219" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p4_lt_blue" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Blue line = Fibre optic cable" vertex="1">
+        <mxCell id="p4_lt_blue" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Blue line = Fibre optic cable&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="204" as="geometry" />
         </mxCell>
         <mxCell id="p4_ll_black" edge="1" parent="p4_leg" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;">
@@ -1137,11 +1146,11 @@
             <mxPoint x="59" y="259" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="p4_lt_black" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Black line = Ethernet cable (Cat6A)" vertex="1">
+        <mxCell id="p4_lt_black" parent="p4_leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Black line = Ethernet cable (Cat6A)&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="350" x="72" y="244" as="geometry" />
         </mxCell>
-        <mxCell id="p4_lt_note" parent="p4_leg" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="8 Wi-Fi access points campus-wide: Administration 2 · Library 2 · Ground Floor 2 · First Floor 2. AP positions are approximate; dashed circles show typical coverage." vertex="1">
-          <mxGeometry height="50" width="410" x="15" y="288" as="geometry" />
+        <mxCell id="p4_lt_note" parent="p4_leg" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontStyle=2;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;8 Wi-Fi access points campus-wide: Administration 2 · Library 2 · Ground Floor 2 · First Floor 2. AP positions are approximate; dashed circles show typical coverage.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="410" x="30" y="270" as="geometry" />
         </mxCell>
         <mxCell id="p4_tb_title" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;: Teaching Block First Floor Plan" vertex="1">
           <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
@@ -1149,19 +1158,19 @@
         <mxCell id="p4_tb_author" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
         </mxCell>
-        <mxCell id="p4_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.1" vertex="1">
+        <mxCell id="p4_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
           <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p4_tb_date" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
           <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p4_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-4 · Sheet 4 of 5" vertex="1">
+        <mxCell id="p4_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-4 · Sheet 4 of 8" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p4_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="EQUIPMENT REGISTER (per Part B inventory)&#10;MLIMA-ASW-04: Nexalink NL-AS48P | S/N NX-ASW-26007&lt;br&gt;MLIMA-ASW-05: Nexalink NL-AS24P | S/N NX-ASW-26031 · Rack T1, U5&#10;AP-F1: Nexalink NX-AP6E | S/N NX-AP-26016&#10;AP-F2: Nexalink NX-AP6E | S/N NX-AP-26017&#10;Rack T1, U8 (IDF-T1), per Part B inventory." vertex="1">
-          <mxGeometry height="120" width="430" x="1190" y="500" as="geometry" />
+        <mxCell id="p4_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;EQUIPMENT REGISTER (per Part B inventory)&lt;br&gt;MLIMA-ASW-04: Nexalink NL-AS48P | S/N NX-ASW-26007&lt;br&gt;MLIMA-ASW-05: Nexalink NL-AS24P | S/N NX-ASW-26031 · Rack T1, U5&lt;br&gt;AP-F1: Nexalink NX-AP6E | S/N NX-AP-26016&lt;br&gt;AP-F2: Nexalink NX-AP6E | S/N NX-AP-26017&lt;br&gt;Rack T1, U8 (IDF-T1), per Part B inventory.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="430" x="1190" y="460" as="geometry" />
         </mxCell>
-      <mxCell id="p4_asw5" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;fontStyle=0;" value="" vertex="1">
+        <mxCell id="p4_asw5" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;fontStyle=0;" value="" vertex="1">
           <mxGeometry height="40" width="60" x="930" y="560" as="geometry" />
         </mxCell>
         <mxCell id="p4_swl5" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#000000;fontStyle=1;" value="Lab D Switch&lt;br&gt;MLIMA-ASW-05&lt;br&gt;24-port" vertex="1">
@@ -1170,21 +1179,26 @@
         <mxCell id="p4_ef5" edge="1" parent="1" source="p4_asw5" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;fontSize=11;labelBackgroundColor=#ffffff;fontColor=#0050cc;fontStyle=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p4_fb" value="F-MDF-T1-02 · ASW-05 Gi1/1/1 ↔ CORE Te1/0/4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="960" y="690" /><mxPoint x="1070" y="690" /></Array>
+              <mxPoint x="960" y="690" />
+              <mxPoint x="1070" y="690" />
+            </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="rev_hist" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · Lab D room and MLIMA-ASW-05 added (former open study area)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="900" height="16" as="geometry" /></mxCell></root>
+        <mxCell id="rev_hist" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · Lab D room and MLIMA-ASW-05 added (former open study area) &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheets 6 to 8 added (site plan, WAN diagram, Lab C plan); sheet total now 8" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+      </root>
     </mxGraphModel>
   </diagram>
   <diagram id="p5" name="A3-5 Network Riser Diagram">
-    <mxGraphModel dx="2479" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="p5_title" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Network Riser Diagram" vertex="1">
           <mxGeometry height="42" width="1100" x="20" y="10" as="geometry" />
         </mxCell>
-        <mxCell id="p5_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="How the Library and the Teaching Block floors connect to the Administration Block MDF&amp;nbsp;" vertex="1">
+        <mxCell id="p5_sub" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;How the Library and the Teaching Block floors connect to the Administration Block MDF&amp;nbsp;&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="24" width="1140" x="20" y="52" as="geometry" />
         </mxCell>
         <mxCell id="p5_sheet" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=14;fontColor=#000000;fontStyle=1;" value="Mlima College · A3 Sheet 5 of 5" vertex="1">
@@ -1403,19 +1417,19 @@
         <mxCell id="p5_tb_author" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
         </mxCell>
-        <mxCell id="p5_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.1" vertex="1">
+        <mxCell id="p5_tb_rev" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
           <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
         </mxCell>
         <mxCell id="p5_tb_date" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
           <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p5_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-5 · Sheet 5 of 5" vertex="1">
+        <mxCell id="p5_tb_sheet" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-5 · Sheet 5 of 8" vertex="1">
           <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
         </mxCell>
-        <mxCell id="p5_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;EQUIPMENT REGISTER (per Part B inventory)&lt;br&gt;MLIMA-ASW-01: Nexalink NL-AS48P | NX-ASW-26004&lt;br&gt;MLIMA-ASW-02: Nexalink NL-AS48P | NX-ASW-26005&lt;br&gt;MLIMA-ASW-03: Nexalink NL-AS48P | NX-ASW-26006&lt;br&gt;MLIMA-ASW-04: Nexalink NL-AS48P | NX-ASW-26007&lt;br&gt;MLIMA-ASW-05: Nexalink NL-AS24P | NX-ASW-26031&lt;br&gt;OM4 backbone links shown in riser; exact interface/strand IDs to verify.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+        <mxCell id="p5_fictional_equipment_note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;EQUIPMENT REGISTER (per Part B inventory)&lt;br&gt;MLIMA-ASW-01: Nexalink NL-AS48P | NX-ASW-26004&lt;br&gt;MLIMA-ASW-02: Nexalink NL-AS48P | NX-ASW-26005&lt;br&gt;MLIMA-ASW-03: Nexalink NL-AS48P | NX-ASW-26006&lt;br&gt;MLIMA-ASW-04: Nexalink NL-AS48P | NX-ASW-26007&lt;br&gt;MLIMA-ASW-05: Nexalink NL-AS24P | NX-ASW-26031&lt;br&gt;OM4 backbone fibres: F-MDF-L1-01, F-MDF-T0-01, F-MDF-T1-01, F-MDF-T1-02 (see the patch schedule for panel ports).&lt;/font&gt;&lt;/b&gt;" vertex="1">
           <mxGeometry height="160" width="430" x="1630" y="135" as="geometry" />
         </mxCell>
-      <mxCell id="p5_fsw5" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;fontStyle=1;" value="Access Switch&lt;br&gt;MLIMA-ASW-05 · 24-port" vertex="1">
+        <mxCell id="p5_fsw5" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;fontStyle=1;" value="Access Switch&lt;br&gt;MLIMA-ASW-05 · 24-port" vertex="1">
           <mxGeometry height="40" width="60" x="1200" y="690" as="geometry" />
         </mxCell>
         <mxCell id="p5_fpd" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;spacingLeft=6;fontSize=12;fontStyle=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Computer Lab D&lt;br&gt;20 PCs (new)&lt;/font&gt;&lt;/b&gt;" vertex="1">
@@ -1427,10 +1441,699 @@
         <mxCell id="p5_ff5" edge="1" parent="1" source="p5_core" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;fontSize=11;labelBackgroundColor=#ffffff;fontColor=#0050cc;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="p5_fsw5" value="F-MDF-T1-02 · CORE Te1/0/4 ↔ ASW-05 Gi1/1/1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="700" y="510" /><mxPoint x="700" y="660" /><mxPoint x="1170" y="660" /><mxPoint x="1170" y="710" /></Array>
+              <mxPoint x="700" y="510" />
+              <mxPoint x="700" y="660" />
+              <mxPoint x="1170" y="660" />
+              <mxPoint x="1170" y="710" />
+            </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="rev_hist" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · MLIMA-ASW-05 and Lab D added" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="900" height="16" as="geometry" /></mxCell></root>
+        <mxCell id="rev_hist" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.1 · 13 Dec 2026 · CHG-0003 · MLIMA-ASW-05 and Lab D added &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheets 6 to 8 added (site plan, WAN diagram, Lab C plan); sheet total now 8" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="EnQXLkErBLlGP16U0e2h" name="A3-6 Campus Site Plan">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p6_1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Campus Site Plan and Backbone Fibre" vertex="1">
+          <mxGeometry height="42" width="1300" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Three buildings, MDF, three IDFs and the OM4 backbone. Schematic, not to scale; route lengths are assumptions.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="1500" x="20" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;: Campus Site Plan and Backbone Fibre" vertex="1">
+          <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
+          <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
+          <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_7" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-6 · Sheet 6 of 8" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_8" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheet added to complete the A3 set (not part of CHG-0003)" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_9" parent="1" style="rounded=0;html=1;fillColor=#f7f7f2;strokeColor=#999999;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="940" width="1574" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_10" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=14;fontColor=#555555;" value="&lt;b&gt;Mlima College campus&lt;/b&gt; (fictional)" vertex="1">
+          <mxGeometry height="24" width="500" x="50" y="104" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_adm" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=16;align=center;verticalAlign=top;" value="&lt;b&gt;Administration Block&lt;/b&gt;&lt;br&gt;2 floors" vertex="1">
+          <mxGeometry height="300" width="440" x="140" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_mdf" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=13;align=center;verticalAlign=top;" value="&lt;b&gt;MDF / Server Room&lt;/b&gt; (Rack A, 42U)&lt;br&gt;CORE-01 · FW-01 · EDGE-01&lt;br&gt;ASW-01 · DNS01 · FS01 · UPS" vertex="1">
+          <mxGeometry height="150" width="260" x="180" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_ont" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=12;align=center;verticalAlign=middle;" value="&lt;b&gt;ONT-ISP-01&lt;/b&gt;&lt;br&gt;wall-mount shelf" vertex="1">
+          <mxGeometry height="40" width="200" x="180" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_lib" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=16;align=center;verticalAlign=top;" value="&lt;b&gt;Library&lt;/b&gt;&lt;br&gt;1 floor" vertex="1">
+          <mxGeometry height="220" width="380" x="760" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_idfl1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=13;align=center;verticalAlign=top;" value="&lt;b&gt;IDF-L1&lt;/b&gt; (Rack L1)&lt;br&gt;ASW-02&lt;br&gt;OM4 panel PP-L1-F" vertex="1">
+          <mxGeometry height="100" width="230" x="800" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_tb" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=16;align=center;verticalAlign=top;" value="&lt;b&gt;Teaching Block&lt;br&gt;2 floors&lt;/b&gt;" vertex="1">
+          <mxGeometry height="380" width="560" x="1000" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_idft0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=13;align=center;verticalAlign=top;" value="&lt;b&gt;IDF-T0&lt;/b&gt; (ground floor, Rack T0)&lt;br&gt;ASW-03&lt;br&gt;OM4 panel PP-T0-F" vertex="1">
+          <mxGeometry height="100" width="230" x="1040" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_idft1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=13;align=center;verticalAlign=top;" value="&lt;b&gt;IDF-T1&lt;/b&gt; (first floor, Rack T1)&lt;br&gt;ASW-04 · ASW-05&lt;br&gt;OM4 panel PP-T1-F" vertex="1">
+          <mxGeometry height="110" width="230" x="1040" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_11" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#777777;strokeWidth=2;dashed=1;fontSize=12;horizontal=0;" value="Riser shaft" vertex="1">
+          <mxGeometry height="250" width="60" x="1290" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_12" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Ground floor:&lt;br&gt;Labs A and B, Open Study Area&lt;br&gt;&lt;br&gt;First floor:&lt;br&gt;Lab C, Lab D&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="170" x="1370" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_isp" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#999999;strokeWidth=2;fontSize=13;align=center;verticalAlign=middle;" value="&lt;b&gt;ISP network&lt;/b&gt;&lt;br&gt;Internet" vertex="1">
+          <mxGeometry height="80" width="170" x="30" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_13" edge="1" parent="1" source="p6_isp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeColor=#d79b00;strokeWidth=5;labelBackgroundColor=#ffffff;fontSize=11;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="p6_ont" value="ISP fibre&lt;br&gt;Circuit MLIMA-ISP-100M-01&lt;br&gt;100 Mbps">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="115" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_14" edge="1" parent="1" source="p6_ont" style="html=1;endArrow=none;strokeColor=#d79b00;strokeWidth=4;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="p6_mdf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_15" edge="1" parent="1" source="p6_mdf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeColor=#00A7B5;strokeWidth=5;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.27;entryX=0;entryY=0.5;" target="p6_idfl1" value="F-MDF-L1-01 · OM4 · about 80 m (assumed)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="520" />
+              <mxPoint x="620" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_16" edge="1" parent="1" source="p6_mdf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeColor=#00A7B5;strokeWidth=5;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="p6_idft0" value="&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;F-MDF-T0-01 · OM4 · about 110 m (assumed)&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="660" y="555" />
+              <mxPoint x="660" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_17" edge="1" parent="1" source="p6_mdf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;strokeColor=#00A7B5;strokeWidth=5;labelBackgroundColor=#ffffff;fontSize=11;exitX=1;exitY=0.77;entryX=0;entryY=0.5;" target="p6_idft1" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;F-MDF-T1-01 and F-MDF-T1-02 · OM4 · via riser · about 125 m (assumed)&lt;/font&gt;&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="596" />
+              <mxPoint x="700" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_18" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Notes. Schematic plan, not to scale. Route lengths are assumed (the scenario gives none); all runs are far inside the 550 m OM4 limit for 1 Gbps. Duct routes are assumed underground between buildings and inside the riser shaft between the Teaching Block floors. Port-level detail is on drawing A2.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="720" x="40" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_19" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontColor=#333333;" value="&lt;b&gt;N&lt;/b&gt; ↑" vertex="1">
+          <mxGeometry height="30" width="80" x="1500" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_20" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="220" width="360" x="1220" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_21" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#555555;strokeWidth=2;fontSize=10;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="22" width="46" x="1234" y="209" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_22" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Building&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="280" x="1292" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_23" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#555555;strokeWidth=2;fontSize=10;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="22" width="46" x="1234" y="243" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_24" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;MDF or IDF room&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="28" width="280" x="1292" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_25" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#00A7B5;strokeWidth=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1234" y="287" as="sourcePoint" />
+            <mxPoint x="1280" y="287" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_26" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;OM4 backbone fibre (aqua)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="280" x="1292" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_27" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#d79b00;strokeWidth=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1234" y="321" as="sourcePoint" />
+            <mxPoint x="1280" y="321" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_28" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;ISP circuit fibre&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="280" x="1292" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="p6_29" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#777777;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1234" y="355" as="sourcePoint" />
+            <mxPoint x="1280" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p6_30" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Riser shaft&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="280" x="1292" y="342" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="8TnpcIP3ngIzdjODPTQ0" name="A3-7 WAN Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p7_1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="WAN Diagram: ISP Circuit to Campus Core" vertex="1">
+          <mxGeometry height="42" width="1300" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;ISP circuit MLIMA-ISP-100M-01, 100 Mbps fibre. Production port names; Packet Tracer names are in the equipment workbook, sheet PT Port Mapping.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="1500" x="20" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;: WAN Diagram: ISP Circuit to Campus Core" vertex="1">
+          <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
+          <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
+          <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_7" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-7 · Sheet 7 of 8" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_8" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 11 Dec 2026 · CHG-0001 · initial issue &amp;nbsp;|&amp;nbsp; 1.2 · 13 Dec 2026 · CHG-0001 · sheet added to complete the A3 set (not part of CHG-0003)" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_zone_isp" parent="1" style="rounded=0;html=1;fillColor=#fafafa;strokeColor=#aaaaaa;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="330" width="500" x="20" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_9" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fontColor=#777777;" value="&lt;b&gt;Provider side&lt;/b&gt; (ISP-managed)" vertex="1">
+          <mxGeometry height="22" width="300" x="30" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_isp" parent="1" style="ellipse;html=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=2;fontSize=13;" value="&lt;b&gt;ISP network&lt;br&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="170" x="30" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_ont" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontSize=13;align=center;verticalAlign=middle;" value="&lt;b&gt;ONT-ISP-01&lt;br&gt;MC-AST-0030&lt;br&gt;provider-managed&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="170" x="300" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_edge" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=13;align=center;verticalAlign=middle;" value="&lt;b&gt;MLIMA-EDGE-01&lt;br&gt;edge router&lt;br&gt;MC-AST-0001&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="190" x="590" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_fw" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=13;align=center;verticalAlign=middle;" value="&lt;b&gt;MLIMA-FW-01&lt;br&gt;firewall&lt;br&gt;MC-AST-0002&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="190" x="910" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_core" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=13;align=center;verticalAlign=middle;" value="&lt;b&gt;MLIMA-CORE-01&lt;br&gt;Layer 3 core switch&lt;br&gt;MC-AST-0003&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="190" x="1230" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_lan" parent="1" style="ellipse;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=2;fontSize=12;" value="&lt;b&gt;Campus LAN&lt;br&gt;VLANs 10, 20, 30, 40, 50, 99&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="130" x="1500" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_10" edge="1" parent="1" source="p7_isp" style="html=1;endArrow=none;strokeWidth=5;strokeColor=#d79b00;" target="p7_ont" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_11" edge="1" parent="1" source="p7_ont" style="html=1;endArrow=none;strokeWidth=5;strokeColor=#0066FF;" target="p7_edge" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_12" edge="1" parent="1" source="p7_edge" style="html=1;endArrow=none;strokeWidth=5;strokeColor=#0066FF;" target="p7_fw" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_13" edge="1" parent="1" source="p7_fw" style="html=1;endArrow=none;strokeWidth=5;strokeColor=#0066FF;" target="p7_core" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_14" edge="1" parent="1" source="p7_core" style="html=1;endArrow=none;strokeWidth=5;strokeColor=#777777;" target="p7_lan" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_15" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;ISP fibre&lt;br&gt;Circuit MLIMA-ISP-100M-01&lt;br&gt;100 Mbps&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="130" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_16" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;198.51.100.0/30&lt;br&gt;ONT .1 (LAN1) to EDGE .2 (Gi0/0/0)&lt;br&gt;demarcation point&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="400" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_17" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;10.10.101.0/30&lt;br&gt;EDGE .1 (Gi0/0/1) to FW .2 (Gi0/0)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="715" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_18" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;10.10.100.0/30&lt;br&gt;FW .1 (Gi0/1) to CORE .2 (Gi1/0/2)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="260" x="1035" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_19" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Trunks and SVIs&lt;br&gt;to access switches&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="1330" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_20" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#cc0000;strokeWidth=3;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="555" y="320" as="sourcePoint" />
+            <mxPoint x="555" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7_21" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;span style=&quot;color: rgb(204, 0, 0);&quot;&gt;NAT boundary&lt;/span&gt;&lt;br&gt;PAT on MLIMA-EDGE-01 WAN interface&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="260" x="425" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_22" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=12;fontColor=#cc6600;" value="&lt;b&gt;Firewall zones:&lt;/b&gt; outside (left) · inside (right)" vertex="1">
+          <mxGeometry height="24" width="300" x="840" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_23" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;ONT-ISP-01&lt;br&gt;Provider-managed. Fibre in, Ethernet LAN1 out. Demarcation of the circuit.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="150" width="185" x="300" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_24" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;MLIMA-EDGE-01&lt;br&gt;Gi0/0/0 WAN 198.51.100.2/30&lt;br&gt;Gi0/0/1 10.10.101.1/30&lt;br&gt;Default route 0.0.0.0/0 via 198.51.100.1&lt;br&gt;NAT overload, ACL 1 permits 10.10.0.0/16&lt;br&gt;Static 10.10.0.0/16 via 10.10.101.2&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="230" width="250" x="600" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_25" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;MLIMA-FW-01&lt;br&gt;Gi0/0 outside 10.10.101.2/30&lt;br&gt;Gi0/1 inside 10.10.100.1/30&lt;br&gt;Default route via 10.10.101.1&lt;br&gt;Static 10.10.0.0/16 via 10.10.100.2&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="230" width="250" x="880" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_26" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;MLIMA-CORE-01&lt;br&gt;Gi1/0/2 10.10.100.2/30 to the firewall&lt;br&gt;Default route 0.0.0.0/0 via 10.10.100.1&lt;br&gt;SVIs: VLAN 10, 20, 30, 40, 50, 99&lt;br&gt;DHCP relay to 10.10.30.10&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="230" width="250" x="1200" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_27" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Capacity and alerts. The 100 Mbps circuit is the limit for the whole campus. The performance baseline (C5) raises an alert at 70 percent (70 Mbps) sustained over 5 minutes. All VLANs, including VLAN 50 (Lab D, CHG-0003), share this one circuit and reach it through the core, the firewall and the edge router. There is no second circuit, so there is no redundant WAN path.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="760" x="40" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_28" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="220" width="400" x="1200" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_29" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#d79b00;strokeWidth=5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1214" y="829" as="sourcePoint" />
+            <mxPoint x="1260" y="829" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7_30" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="ISP circuit fibre (provider side)" vertex="1">
+          <mxGeometry height="28" width="320" x="1272" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_31" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1214" y="863" as="sourcePoint" />
+            <mxPoint x="1260" y="863" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p7_32" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="Customer links (Cat6A or patch)" vertex="1">
+          <mxGeometry height="28" width="320" x="1272" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_33" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#555555;strokeWidth=2;fontSize=10;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="22" width="46" x="1214" y="887" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_34" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="Router" vertex="1">
+          <mxGeometry height="28" width="320" x="1272" y="884" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_35" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#555555;strokeWidth=2;fontSize=10;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="22" width="46" x="1214" y="921" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_36" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="Firewall" vertex="1">
+          <mxGeometry height="28" width="320" x="1272" y="918" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_37" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#555555;strokeWidth=2;fontSize=10;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="22" width="46" x="1214" y="955" as="geometry" />
+        </mxCell>
+        <mxCell id="p7_38" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="Core switch" vertex="1">
+          <mxGeometry height="28" width="320" x="1272" y="952" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="NB1Fh6NbcKaaJGseyLJH" name="A3-8 Lab C Floor Plan">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p8_1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="Computer Lab C: Outlets, Cable IDs and AP Coverage" vertex="1">
+          <mxGeometry height="42" width="1300" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Teaching Block first floor. Scale 1 m = 40 px. Coverage is a design estimate (no survey tool used), not a measurement.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="1500" x="20" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;: Computer Lab C: Outlets, Cable IDs and AP Coverage" vertex="1">
+          <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.2" vertex="1">
+          <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
+          <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_7" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: A3-8 · Sheet 8 of 8" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_8" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Z&lt;/b&gt;" vertex="1">
+          <mxGeometry height="16" width="900" x="620" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_ring_y" parent="1" style="ellipse;html=1;fillColor=#ffd966;fillOpacity=18;strokeColor=#d6b656;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="720" width="720" x="60" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_ring_g" parent="1" style="ellipse;html=1;fillColor=#00cc66;fillOpacity=22;strokeColor=#00994d;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="480" width="480" x="180" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_room" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=none;strokeColor=#9673a6;strokeWidth=4;fontSize=14;align=center;verticalAlign=top;" value="&lt;b&gt;Computer Lab C&lt;/b&gt; (13.0 m × 8.25 m)" vertex="1">
+          <mxGeometry height="330" width="520" x="160" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_9" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="190" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_10" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="200" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_11" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-01" vertex="1">
+          <mxGeometry height="14" width="44" x="186" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_12" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="238" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_13" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="248" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_14" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-02" vertex="1">
+          <mxGeometry height="14" width="44" x="234" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_15" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="286" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_16" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="296" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_17" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-03" vertex="1">
+          <mxGeometry height="14" width="44" x="282" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_18" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="334" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_19" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="344" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_20" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-04" vertex="1">
+          <mxGeometry height="14" width="44" x="330" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_21" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="382" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_22" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="392" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_23" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-05" vertex="1">
+          <mxGeometry height="14" width="44" x="378" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_24" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="430" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_25" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="440" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_26" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-06" vertex="1">
+          <mxGeometry height="14" width="44" x="426" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_27" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="478" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_28" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="488" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_29" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-07" vertex="1">
+          <mxGeometry height="14" width="44" x="474" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_30" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="526" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_31" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="536" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_32" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-08" vertex="1">
+          <mxGeometry height="14" width="44" x="522" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_33" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="574" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_34" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="584" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_35" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-09" vertex="1">
+          <mxGeometry height="14" width="44" x="570" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_36" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="622" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_37" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="632" y="314" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_38" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-10" vertex="1">
+          <mxGeometry height="14" width="44" x="618" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_39" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="190" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_40" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="200" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_41" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-11" vertex="1">
+          <mxGeometry height="14" width="44" x="186" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_42" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="238" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_43" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="248" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_44" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-12" vertex="1">
+          <mxGeometry height="14" width="44" x="234" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_45" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="286" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_46" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="296" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_47" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-13" vertex="1">
+          <mxGeometry height="14" width="44" x="282" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_48" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="334" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_49" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="344" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_50" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-14" vertex="1">
+          <mxGeometry height="14" width="44" x="330" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_51" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="382" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_52" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="392" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_53" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-15" vertex="1">
+          <mxGeometry height="14" width="44" x="378" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_54" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="430" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_55" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="440" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_56" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-16" vertex="1">
+          <mxGeometry height="14" width="44" x="426" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_57" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="478" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_58" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="488" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_59" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-17" vertex="1">
+          <mxGeometry height="14" width="44" x="474" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_60" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="526" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_61" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="536" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_62" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-18" vertex="1">
+          <mxGeometry height="14" width="44" x="522" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_63" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="574" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_64" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="584" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_65" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-19" vertex="1">
+          <mxGeometry height="14" width="44" x="570" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_66" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="622" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_67" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="632" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_68" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-20" vertex="1">
+          <mxGeometry height="14" width="44" x="618" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_69" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="190" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_70" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="200" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_71" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-21" vertex="1">
+          <mxGeometry height="14" width="44" x="186" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_72" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="238" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_73" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="248" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_74" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-22" vertex="1">
+          <mxGeometry height="14" width="44" x="234" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_75" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="286" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_76" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="296" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_77" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-23" vertex="1">
+          <mxGeometry height="14" width="44" x="282" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_78" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="334" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_79" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="344" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_80" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-24" vertex="1">
+          <mxGeometry height="14" width="44" x="330" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_81" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="382" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_82" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="392" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_83" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-25" vertex="1">
+          <mxGeometry height="14" width="44" x="378" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_84" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="430" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_85" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="440" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_86" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-26" vertex="1">
+          <mxGeometry height="14" width="44" x="426" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_87" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="478" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_88" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="488" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_89" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-27" vertex="1">
+          <mxGeometry height="14" width="44" x="474" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_90" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="526" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_91" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="536" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_92" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-28" vertex="1">
+          <mxGeometry height="14" width="44" x="522" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_93" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="574" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_94" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="584" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_95" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-29" vertex="1">
+          <mxGeometry height="14" width="44" x="570" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_96" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="622" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_97" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="10" width="16" x="632" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_98" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;fontColor=#333333;" value="LC-30" vertex="1">
+          <mxGeometry height="14" width="44" x="618" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_ap" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.wireless_hub;fillColor=#ffe6cc;strokeColor=#d79b00;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;fontStyle=1;" value="AP-F1" vertex="1">
+          <mxGeometry height="45" width="50" x="395" y="437" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_99" parent="1" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=10;" value="Door" vertex="1">
+          <mxGeometry height="24" width="40" x="630" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_100" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Outlets LC-01 to LC-10 (outlet · cable ID · panel port · switch port)&lt;br&gt;LC-01 · ML-TB-1-LC-01 · PP-T1-01 p01 · ASW-04 Gi1/0/1&lt;br&gt;LC-02 · ML-TB-1-LC-02 · PP-T1-01 p02 · ASW-04 Gi1/0/2&lt;br&gt;LC-03 · ML-TB-1-LC-03 · PP-T1-01 p03 · ASW-04 Gi1/0/3&lt;br&gt;LC-04 · ML-TB-1-LC-04 · PP-T1-01 p04 · ASW-04 Gi1/0/4&lt;br&gt;LC-05 · ML-TB-1-LC-05 · PP-T1-01 p05 · ASW-04 Gi1/0/5&lt;br&gt;LC-06 · ML-TB-1-LC-06 · PP-T1-01 p06 · ASW-04 Gi1/0/6&lt;br&gt;LC-07 · ML-TB-1-LC-07 · PP-T1-01 p07 · ASW-04 Gi1/0/7&lt;br&gt;LC-08 · ML-TB-1-LC-08 · PP-T1-01 p08 · ASW-04 Gi1/0/8&lt;br&gt;LC-09 · ML-TB-1-LC-09 · PP-T1-01 p09 · ASW-04 Gi1/0/9&lt;br&gt;LC-10 · ML-TB-1-LC-10 · PP-T1-01 p10 · ASW-04 Gi1/0/10&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="190" width="300" x="720" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_101" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Outlets LC-11 to LC-20 (outlet · cable ID · panel port · switch port)&lt;br&gt;LC-11 · ML-TB-1-LC-11 · PP-T1-01 p11 · ASW-04 Gi1/0/11&lt;br&gt;LC-12 · ML-TB-1-LC-12 · PP-T1-01 p12 · ASW-04 Gi1/0/12&lt;br&gt;LC-13 · ML-TB-1-LC-13 · PP-T1-01 p13 · ASW-04 Gi1/0/13&lt;br&gt;LC-14 · ML-TB-1-LC-14 · PP-T1-01 p14 · ASW-04 Gi1/0/14&lt;br&gt;LC-15 · ML-TB-1-LC-15 · PP-T1-01 p15 · ASW-04 Gi1/0/15&lt;br&gt;LC-16 · ML-TB-1-LC-16 · PP-T1-01 p16 · ASW-04 Gi1/0/16&lt;br&gt;LC-17 · ML-TB-1-LC-17 · PP-T1-01 p17 · ASW-04 Gi1/0/17&lt;br&gt;LC-18 · ML-TB-1-LC-18 · PP-T1-01 p18 · ASW-04 Gi1/0/18&lt;br&gt;LC-19 · ML-TB-1-LC-19 · PP-T1-01 p19 · ASW-04 Gi1/0/19&lt;br&gt;LC-20 · ML-TB-1-LC-20 · PP-T1-01 p20 · ASW-04 Gi1/0/20&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="190" width="300" x="1030" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_102" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=10;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Outlets LC-21 to LC-30 (outlet · cable ID · panel port · switch port)&lt;br&gt;LC-21 · ML-TB-1-LC-21 · PP-T1-01 p21 · ASW-04 Gi1/0/21&lt;br&gt;LC-22 · ML-TB-1-LC-22 · PP-T1-01 p22 · ASW-04 Gi1/0/22&lt;br&gt;LC-23 · ML-TB-1-LC-23 · PP-T1-01 p23 · ASW-04 Gi1/0/23&lt;br&gt;LC-24 · ML-TB-1-LC-24 · PP-T1-01 p24 · ASW-04 Gi1/0/24&lt;br&gt;LC-25 · ML-TB-1-LC-25 · PP-T1-01 p25 · ASW-04 Gi1/0/25&lt;br&gt;LC-26 · ML-TB-1-LC-26 · PP-T1-01 p26 · ASW-04 Gi1/0/26&lt;br&gt;LC-27 · ML-TB-1-LC-27 · PP-T1-01 p27 · ASW-04 Gi1/0/27&lt;br&gt;LC-28 · ML-TB-1-LC-28 · PP-T1-01 p28 · ASW-04 Gi1/0/28&lt;br&gt;LC-29 · ML-TB-1-LC-29 · PP-T1-01 p29 · ASW-04 Gi1/0/29&lt;br&gt;LC-30 · ML-TB-1-LC-30 · PP-T1-01 p30 · ASW-04 Gi1/0/30&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="190" width="300" x="1340" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_103" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;AP-F1 (MC-AST-0016) · ceiling mount · cable ML-TB-1-AP-F1 · ceiling outlet CL-AP-F1 · PP-T1-01 port 47 · MLIMA-ASW-04 Gi1/0/47 (trunk, native VLAN 99, allowed 40,99, PoE)&lt;br&gt;Workstation ports Gi1/0/1 to Gi1/0/30 are access ports in VLAN 20, Cat6A blue patch leads, PP-T1-01 in Rack T1 (IDF-T1).&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="900" x="720" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_104" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Expected coverage (design estimate). Green ring: strong signal within about 6 m of AP-F1. Yellow dashed ring: usable signal within about 9 m. The farthest workstation corner is about 8.1 m from the AP, so all 30 workstation positions and the room fall inside the usable ring. A site survey with a tool such as Ekahau would replace this estimate with a measured heatmap. The second AP on this floor (AP-F2) is outside the lab and is not shown.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="900" x="720" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_105" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#333333;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Notes. Room size, PC positions and the AP position are assumptions (the scenario gives none). Outlet IDs and cable IDs match the patch schedule in the equipment workbook (sheet Patch Scheduling, rows ML-TB-1-LC-01 to 30). Computer Lab D (CHG-0003) is a separate room; its outlets are LD-01 to LD-20 on PP-T1-02.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="130" width="620" x="40" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_106" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="290" width="380" x="1220" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_107" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;" value="" vertex="1">
+          <mxGeometry height="26" width="36" x="1240" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_108" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Workstation (30)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="300" x="1292" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_109" parent="1" style="rounded=0;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="12" width="16" x="1248" y="798" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_110" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Network outlet LC-nn&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="300" x="1292" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_111" parent="1" style="html=1;strokeWidth=2;shape=mxgraph.networks.wireless_hub;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="26" width="30" x="1240" y="824" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_112" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Access point AP-F1&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="300" x="1292" y="824" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_113" parent="1" style="ellipse;html=1;fillColor=#00cc66;fillOpacity=35;strokeColor=#00994d;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="26" width="40" x="1234" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_114" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Strong coverage, about 6 m&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="300" x="1292" y="858" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_115" parent="1" style="ellipse;html=1;fillColor=#ffd966;fillOpacity=30;strokeColor=#d6b656;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="26" width="40" x="1234" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_116" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Usable coverage, about 9 m&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="300" x="1292" y="892" as="geometry" />
+        </mxCell>
+        <mxCell id="p8_117" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1234" y="939" as="sourcePoint" />
+            <mxPoint x="1280" y="939" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p8_118" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=12;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Cat6A cable (blue)&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="28" width="300" x="1292" y="926" as="geometry" />
+        </mxCell>
+      </root>
     </mxGraphModel>
   </diagram>
 </mxfile>
