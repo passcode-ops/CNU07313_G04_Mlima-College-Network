@@ -1,0 +1,289 @@
+<mxfile host="Electron">
+  <diagram id="mlima-physical" name="Physical Topology">
+    <mxGraphModel dx="910" dy="737" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=30;fontStyle=1;align=left;verticalAlign=middle;" value="Mlima College Physical Network Topology" vertex="1">
+          <mxGeometry height="50" width="900" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="isp" parent="1" style="ellipse;shape=cloud;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontSize=13;fontStyle=1;" value="ISP&lt;br&gt;(Internet Service Provider)" vertex="1">
+          <mxGeometry height="90" width="160" x="310" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="adm" parent="1" style="swimlane;html=1;startSize=40;rounded=1;arcSize=3;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=4;fontSize=17;fontStyle=1;horizontal=1;" value="🏢 Administration Block — Main Distribution Frame (MDF) · 2 floors" vertex="1">
+          <mxGeometry height="360" width="1000" x="300" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="router" parent="adm" style="shape=mxgraph.networks.router;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Edge Router&lt;br&gt;MLIMA-EDGE-01&lt;br&gt;NL-RX2200 · Rack A, U35" vertex="1">
+          <mxGeometry height="40" width="60" x="60" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="fw" parent="adm" style="shape=mxgraph.networks.firewall;html=1;fillColor=#f8cecc;strokeColor=#b85450;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Firewall&lt;br&gt;MLIMA-FW-01&lt;br&gt;AF-500 · Rack A, U36" vertex="1">
+          <mxGeometry height="50" width="60" x="280" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="core" parent="adm" style="shape=mxgraph.networks.switch;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Core Switch&lt;br&gt;MLIMA-CORE-01&lt;br&gt;NL-CS48X · Rack A, U37" vertex="1">
+          <mxGeometry height="40" width="60" x="500" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="dhcp" parent="adm" style="shape=mxgraph.networks.server;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="DHCP / DNS Server&lt;br&gt;MLIMA-SRV-DNS01&lt;br&gt;BF-SR2U-32 · Rack A, U30-U31" vertex="1">
+          <mxGeometry height="60" width="50" x="420" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="file" parent="adm" style="shape=mxgraph.networks.server;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="File Server&lt;br&gt;MLIMA-SRV-FS01" vertex="1">
+          <mxGeometry height="60" width="50" x="620" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="asw" parent="adm" style="shape=mxgraph.networks.switch;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Administration Access Switch&lt;br&gt;MLIMA-ASW-01&lt;br&gt;NL-AS48P · Rack A, U34" vertex="1">
+          <mxGeometry height="40" width="60" x="720" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="apcs" parent="adm" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="40 × Administration PCs&lt;br&gt;(AD-01 to AD-40)" vertex="1">
+          <mxGeometry height="50" width="60" x="880" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="d_adm" parent="adm" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#555555;" value="Main network room (4.0 m × 3.5 m) where the campus network is connected and distributed" vertex="1">
+          <mxGeometry height="24" width="980" x="10" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="rk_rack" parent="adm" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;" value="42U rack (floor space for a 2nd rack)" vertex="1">
+          <mxGeometry height="30" width="200" x="20" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="rk_ups" parent="adm" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;" value="UPS 3U" vertex="1">
+          <mxGeometry height="30" width="80" x="230" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="rk_pdu" parent="adm" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;" value="PDU × 2" vertex="1">
+          <mxGeometry height="30" width="80" x="320" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="rk_fpp" parent="adm" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;" value="Fibre patch panel" vertex="1">
+          <mxGeometry height="30" width="150" x="410" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="rk_cpp" parent="adm" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;" value="Copper patch panel" vertex="1">
+          <mxGeometry height="30" width="160" x="570" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="rk_ac" parent="adm" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#9673a6;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#111111;" value="Wall-mounted AC · 1 door" vertex="1">
+          <mxGeometry height="30" width="200" x="740" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="adm_ap" parent="adm" style="shape=mxgraph.networks.wireless_hub;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Wireless Access Points&lt;br&gt;(× 2: AP-A1, AP-A2 · NX-AP6E)" vertex="1">
+          <mxGeometry height="50" width="60" x="880" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="lib" parent="1" style="swimlane;html=1;startSize=40;rounded=1;arcSize=3;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=4;fontSize=17;fontStyle=1;" value="🏢 Library — Intermediate Distribution Frame (IDF-L1)" vertex="1">
+          <mxGeometry height="320" width="480" x="40" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="lib_sw" parent="lib" style="shape=mxgraph.networks.switch;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Library Access Switch&lt;br&gt;MLIMA-ASW-02&lt;br&gt;NL-AS48P · IDF-L1, Rack L1, U8" vertex="1">
+          <mxGeometry height="40" width="60" x="210" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="lib_pc" parent="lib" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Library Computers&lt;br&gt;(20 PCs, LIB-01 to LIB-20)" vertex="1">
+          <mxGeometry height="50" width="60" x="70" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="lib_ap" parent="lib" style="shape=mxgraph.networks.wireless_hub;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Wireless Access Points&lt;br&gt;(× 2: AP-L1, AP-L2 · NX-AP6E)" vertex="1">
+          <mxGeometry height="50" width="60" x="350" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="d_lib" parent="lib" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#555555;" value="Smaller distribution point linking library devices back to the MDF" vertex="1">
+          <mxGeometry height="24" width="460" x="10" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="gf" parent="1" style="swimlane;html=1;startSize=40;rounded=1;arcSize=3;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=4;fontSize=17;fontStyle=1;" value="🏢 Teaching Block — Ground Floor (IDF-T0)" vertex="1">
+          <mxGeometry height="320" width="480" x="590" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="gf_sw" parent="gf" style="shape=mxgraph.networks.switch;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Teaching Ground Floor Switch&lt;br&gt;MLIMA-ASW-03&lt;br&gt;NL-AS48P · IDF-T0, Rack T0, U8" vertex="1">
+          <mxGeometry height="40" width="60" x="210" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="gf_a" parent="gf" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Computer Lab A&lt;br&gt;(20 PCs)" vertex="1">
+          <mxGeometry height="50" width="60" x="15" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="gf_b" parent="gf" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Computer Lab B&lt;br&gt;(24 PCs)" vertex="1">
+          <mxGeometry height="50" width="60" x="125" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="gf_s" parent="gf" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Open Study Area&lt;br&gt;(2 drops)" vertex="1">
+          <mxGeometry height="50" width="60" x="250" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="gf_ap" parent="gf" style="shape=mxgraph.networks.wireless_hub;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Wireless Access Points&lt;br&gt;(× 2: AP-G1, AP-G2 · NX-AP6E)" vertex="1">
+          <mxGeometry height="50" width="60" x="385" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="d_gf" parent="gf" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#555555;" value="Computer Labs A &amp; B, student computers and Wi-Fi" vertex="1">
+          <mxGeometry height="24" width="460" x="10" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ff" parent="1" style="swimlane;html=1;startSize=40;rounded=1;arcSize=3;fillColor=#e1d5e7;strokeColor=#9673a6;strokeWidth=4;fontSize=17;fontStyle=1;" value="🏢 Teaching Block — First Floor (IDF-T1)" vertex="1">
+          <mxGeometry height="320" width="480" x="1140" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="ff_sw" parent="ff" style="shape=mxgraph.networks.switch;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Teaching First Floor Switch&lt;br&gt;MLIMA-ASW-04&lt;br&gt;NL-AS48P · IDF-T1, Rack T1, U8" vertex="1">
+          <mxGeometry height="40" width="60" x="210" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ff_c" parent="ff" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Computer Lab C&lt;br&gt;(30 PCs)" vertex="1">
+          <mxGeometry height="50" width="60" x="40" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ff_s" parent="ff" style="shape=mxgraph.networks.pc;html=1;fillColor=#ffffff;strokeColor=#333333;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;" value="Open Study Area&lt;br&gt;(spare ports, not yet patched)" vertex="1">
+          <mxGeometry height="50" width="60" x="200" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ff_ap" parent="ff" style="shape=mxgraph.networks.wireless_hub;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;verticalLabelPosition=bottom;verticalAlign=top;fontSize=13;fontStyle=1;" value="Wireless Access Points&lt;br&gt;(× 2: AP-F1, AP-F2 · NX-AP6E)" vertex="1">
+          <mxGeometry height="50" width="60" x="360" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="d_ff" parent="ff" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontStyle=2;fontColor=#555555;" value="Computer Lab C, student computers and Wi-Fi" vertex="1">
+          <mxGeometry height="24" width="460" x="10" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="e_isp" edge="1" parent="1" source="isp" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;fontSize=13;fontStyle=1;fontColor=#0050cc;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="router" value="Circuit MLIMA-ISP-100M-01 · 100 Mbps fibre&lt;br&gt;ONT-ISP-01 LAN1 ↔ EDGE-01 Gi0/0/0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_lib" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;fontSize=13;fontStyle=1;fontColor=#0050cc;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="lib_sw" value="F-MDF-L1-01 · OM4 fibre 1 Gbps&lt;br&gt;CORE Te1/0/1 ↔ PP-MDF-01 p01 ↔ PP-L1-F p01 ↔ ASW-02 Gi1/1/1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gf" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;fontSize=13;fontStyle=1;fontColor=#0050cc;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="gf_sw" value="F-MDF-T0-01 · OM4 fibre 1 Gbps&lt;br&gt;CORE Te1/0/2 ↔ PP-MDF-01 p02 ↔ PP-T0-F p01 ↔ ASW-03 Gi1/1/1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ff" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;fontSize=13;fontStyle=1;fontColor=#0050cc;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ff_sw" value="F-MDF-T1-01 · OM4 fibre 1 Gbps&lt;br&gt;CORE Te1/0/3 ↔ PP-MDF-01 p03 ↔ PP-T1-F p01 ↔ ASW-04 Gi1/1/1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="router" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;" target="fw" value="ML-AD-G-MD-03 · Cat6A 1 Gbps&lt;br&gt;EDGE-01 Gi0/0/1 ↔ FW-01 Gi0/0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="fw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;" target="core" value="ML-AD-G-MD-02 · Cat6A 1 Gbps&lt;br&gt;FW-01 Gi0/1 ↔ CORE-01 Gi1/0/2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="core" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;" target="dhcp" value="ML-AD-G-MD-04 · Cat6A 1 Gbps&lt;br&gt;CORE Gi1/0/3 ↔ DNS01 eth0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="core" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;" target="file" value="ML-AD-G-MD-05 · Cat6A 1 Gbps&lt;br&gt;CORE Gi1/0/4 ↔ FS01 eth0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="core" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="asw" value="ML-AD-G-MD-01 · Cat6A 1 Gbps (in rack)&lt;br&gt;CORE Gi1/0/1 ↔ ASW-01 Gi1/1/1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="asw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="apcs" value="Cat6A 1 Gbps (blue)&lt;br&gt;ASW-01 Gi1/0/1-40 ↔ PP-MDF-02 p1-40 ↔ AD-01 to AD-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="lib_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="lib_pc" value="Cat6A 1 Gbps (blue)&lt;br&gt;ASW-02 Gi1/0/1-20 ↔ PP-L1-01 p1-20 ↔ LIB-01 to LIB-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="lib_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="lib_ap" value="Cat6A 1 Gbps (yellow)&lt;br&gt;ASW-02 Gi1/0/47-48 ↔ PP-L1-01 p47-48 ↔ AP-L1, AP-L2 (eth0)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="gf_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="gf_a" value="Cat6A 1 Gbps (blue)&lt;br&gt;ASW-03 Gi1/0/25-44 ↔ PP-T0-01 p25-44 ↔ LA-01 to LA-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="gf_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="gf_b" value="Cat6A 1 Gbps (blue)&lt;br&gt;ASW-03 Gi1/0/1-24 ↔ PP-T0-01 p1-24 ↔ LB-01 to LB-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="gf_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="gf_ap" value="Cat6A 1 Gbps (yellow)&lt;br&gt;ASW-03 Gi1/0/47-48 ↔ PP-T0-01 p47-48 ↔ AP-G1, AP-G2 (eth0)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="ff_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="ff_c" value="Cat6A 1 Gbps (blue)&lt;br&gt;ASW-04 Gi1/0/1-30 ↔ PP-T1-01 p1-30 ↔ LC-01 to LC-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="ff_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="ff_ap" value="Cat6A 1 Gbps (yellow)&lt;br&gt;ASW-04 Gi1/0/47-48 ↔ PP-T1-01 p47-48 ↔ AP-F1, AP-F2 (eth0)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="gf_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="gf_s" value="Cat6A 1 Gbps (blue)&lt;br&gt;ASW-03 Gi1/0/45-46 ↔ PP-T0-01 p45-46 ↔ TG-OS-01, TG-OS-02">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="ff_sw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="ff_s" value="Spare ports ASW-04 Gi1/0/31-46&lt;br&gt;(Open Study Area, not yet patched)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="leg" parent="1" style="swimlane;html=1;startSize=34;fillColor=#ffffff;strokeColor=#666666;strokeWidth=2;fontSize=16;fontStyle=1;" value="Key" vertex="1">
+          <mxGeometry height="540" width="280" x="1340" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="li_building" parent="leg" style="rounded=1;arcSize=8;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=3;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_building" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Building / physical location" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="li_server" parent="leg" style="shape=mxgraph.networks.server;fillColor=#e1d5e7;strokeColor=#9673a6;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_server" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Server" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="li_router" parent="leg" style="shape=mxgraph.networks.router;fillColor=#dae8fc;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_router" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Router" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="li_switch" parent="leg" style="shape=mxgraph.networks.switch;fillColor=#d5e8d4;strokeColor=#82b366;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_switch" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Network switch" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="li_pc" parent="leg" style="shape=mxgraph.networks.pc;fillColor=#ffffff;strokeColor=#333333;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_pc" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="User computer" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="li_wifi" parent="leg" style="shape=mxgraph.networks.wireless_hub;fillColor=#ffe6cc;strokeColor=#d79b00;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_wifi" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Wi-Fi access point" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_blue" edge="1" parent="leg" style="endArrow=none;html=1;strokeColor=#0066FF;strokeWidth=5;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="15" y="325" as="sourcePoint" />
+            <mxPoint x="59" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_blue" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Blue line = Fibre backbone" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ll_black" edge="1" parent="leg" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="15" y="369" as="sourcePoint" />
+            <mxPoint x="59" y="369" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lt_black" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Black line = Ethernet cable" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_ap" parent="leg" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontStyle=2;" value="8 Wi-Fi access points on campus:&lt;br&gt;Admin 2 · Library 2 · Ground Floor 2 · First Floor 2" vertex="1">
+          <mxGeometry height="40" width="255" x="15" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="li_firewall" parent="leg" style="shape=mxgraph.networks.firewall;fillColor=#f8cecc;strokeColor=#b85450;html=1;" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_firewall" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Firewall" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="li_cloud" parent="leg" style="ellipse;shape=cloud;html=1;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;" vertex="1">
+          <mxGeometry height="30" width="44" x="15" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="lt_cloud" parent="leg" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;" value="Internet / ISP" vertex="1">
+          <mxGeometry height="30" width="200" x="72" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="cab" parent="1" style="swimlane;html=1;startSize=34;fillColor=#ffffff;strokeColor=#666666;strokeWidth=2;fontSize=15;fontStyle=1;" value="Physical Cable Connections" vertex="1">
+          <mxGeometry height="360" width="260" x="20" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ct0" parent="cab" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;ISP ↔ MDF&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#0050cc&quot;&gt;100 Mbps Fibre · circuit MLIMA-ISP-100M-01&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="235" x="14" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="ct1" parent="cab" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;MDF ↔ Library IDF&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#0050cc&quot;&gt;OM4 Fibre · F-MDF-L1-01&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="235" x="14" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="ct2" parent="cab" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;MDF ↔ Teaching Ground Floor&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#0050cc&quot;&gt;OM4 Fibre · F-MDF-T0-01&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="235" x="14" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="ct3" parent="cab" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;MDF ↔ Teaching First Floor&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#0050cc&quot;&gt;OM4 Fibre · F-MDF-T1-01&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="235" x="14" y="198" as="geometry" />
+        </mxCell>
+        <mxCell id="ct4" parent="cab" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;Access switches ↔ computers&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#000000&quot;&gt;Cat6A Ethernet (blue jacket), 1 Gbps&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="235" x="14" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ct5" parent="cab" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="&lt;b&gt;Access switches ↔ access points&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#000000&quot;&gt;Cat6A Ethernet (yellow jacket), 1 Gbps&lt;/font&gt;" vertex="1">
+          <mxGeometry height="48" width="235" x="14" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="tb_0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;&lt;br&gt;Mlima College Physical Network Topology" vertex="1">
+          <mxGeometry height="64" width="380" x="640" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="tb_1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Author&lt;/b&gt;&lt;br&gt;Goodluck S. Gombania" vertex="1">
+          <mxGeometry height="64" width="240" x="1020" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="tb_2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision&lt;/b&gt;&lt;br&gt;v1" vertex="1">
+          <mxGeometry height="64" width="110" x="1260" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="tb_3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;&lt;br&gt;11 Dec 2026" vertex="1">
+          <mxGeometry height="64" width="250" x="1370" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment_inventory" parent="1" style="swimlane;html=1;startSize=34;fillColor=#f5f5f5;strokeColor=#666666;strokeWidth=2;fontSize=14;fontStyle=1;rounded=0;" value="Equipment Register (Part B inventory)" vertex="1">
+          <mxGeometry height="460" width="280" x="1648" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment_inventory_text" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=10;spacing=5;fontColor=#111111;" value="&lt;b&gt;WAN / Security&lt;br&gt;MLIMA-EDGE-01 | Nexalink NL-RX2200&lt;br&gt;S/N NX-EDGE-26001 (MC-AST-0001)&lt;br&gt;MLIMA-FW-01 | Asterion AF-500&lt;br&gt;S/N AS-FW-26002 (MC-AST-0002)&lt;br&gt;&lt;br&gt;Core / Access Switching&lt;br&gt;MLIMA-CORE-01 | Nexalink NL-CS48X&lt;br&gt;S/N NX-CORE-26003 (MC-AST-0003)&lt;br&gt;MLIMA-ASW-01 | Nexalink NL-AS48P&lt;br&gt;S/N NX-ASW-26004 (MC-AST-0004)&lt;br&gt;MLIMA-ASW-02 | Nexalink NL-AS48P&lt;br&gt;S/N NX-ASW-26005 (MC-AST-0005)&lt;br&gt;MLIMA-ASW-03 | Nexalink NL-AS48P&lt;br&gt;S/N NX-ASW-26006 (MC-AST-0006)&lt;br&gt;MLIMA-ASW-04 | Nexalink NL-AS48P&lt;br&gt;S/N NX-ASW-26007 (MC-AST-0007)&lt;br&gt;&lt;br&gt;Servers&lt;br&gt;MLIMA-SRV-DNS01 | ByteForge BF-SR2U-32&lt;br&gt;S/N BF-DNS-26008 (MC-AST-0008)&lt;br&gt;MLIMA-SRV-FS01 | ByteForge BF-SR2U-32&lt;br&gt;S/N BF-FS-26009 (MC-AST-0009)&lt;br&gt;&lt;br&gt;Access points (8)&lt;br&gt;AP-A1, A2, L1, L2, G1, G2, F1, F2 | Nexalink NX-AP6E&lt;br&gt;(MC-AST-0010 to 0017)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="425" width="256" x="1660" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="e_adm_ap" edge="1" parent="1" source="asw" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=2;fontSize=11;labelBackgroundColor=#ffffff;" target="adm_ap" value="Cat6A 1 Gbps (yellow)&lt;br&gt;ASW-01 Gi1/0/47-48 ↔ PP-MDF-02 ports 47-48 ↔ AP-A1, AP-A2 (eth0)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

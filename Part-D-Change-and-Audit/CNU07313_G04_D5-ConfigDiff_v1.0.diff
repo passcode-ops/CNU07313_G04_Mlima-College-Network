@@ -1,0 +1,35 @@
+diff --git a/configs/MLIMA-ASW-05.cfg b/configs/MLIMA-ASW-05.cfg
+index eb817a0..fef3a0a 100644
+--- a/configs/MLIMA-ASW-05.cfg
++++ b/configs/MLIMA-ASW-05.cfg
+@@ -6,7 +6,7 @@ service password-encryption
+ !
+ hostname MLIMA-ASW-05
+ !
+-enable secret <ENABLE_SECRET>
++enable secret 5 $1$mERr$fNvqtXfIZiDVHgA9zOhCz1
+ !
+ !
+ !
+@@ -14,7 +14,7 @@ ip ssh version 2
+ no ip domain-lookup
+ ip domain-name mlima.local
+ !
+-username netadmin secret <ADMIN_SECRET>
++username netadmin secret 5 $1$mERr$fNvqtXfIZiDVHgA9zOhCz1
+ !
+ !
+ !
+@@ -88,6 +88,7 @@ interface FastEthernet0/11
+  spanning-tree bpduguard enable
+ !
+ interface FastEthernet0/12
++ description TEST DRIFT
+  switchport access vlan 50
+  switchport mode access
+  spanning-tree portfast
+@@ -193,3 +194,4 @@ line vty 5 15
+ ntp server 10.10.30.10
+ !
+ end
++

@@ -1,1 +1,474 @@
-<mxfile host="app.diagrams.net"><diagram id="vrBNB4Rjuy3qrb3W4qH4" name="B3-3 IDF-T1 Planning"><mxGraphModel dx="2479" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="i1_1" value="IDF-T1 (Teaching Block First Floor) Layout, Planning" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="10" width="1500" height="42" as="geometry"/></mxCell><mxCell id="i1_2" value="Top-down view, north up, scale 1 m = 240 px. Positions in metres from the SW corner (x east, y north)." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" vertex="1" parent="1"><mxGeometry x="20" y="52" width="1560" height="24" as="geometry"/></mxCell><mxCell id="i1_3" value="&lt;b&gt;Title&lt;/b&gt;: IDF-T1 (Teaching Block First Floor) Layout, Planning" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="40" y="1078" width="300" height="36" as="geometry"/></mxCell><mxCell id="i1_4" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="340" y="1078" width="260" height="36" as="geometry"/></mxCell><mxCell id="i1_5" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.0" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="40" y="1114" width="150" height="36" as="geometry"/></mxCell><mxCell id="i1_6" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="190" y="1114" width="150" height="36" as="geometry"/></mxCell><mxCell id="i1_7" value="&lt;b&gt;Drawing no.&lt;/b&gt;: B3-3 · Sheet 1 of 2" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="340" y="1114" width="260" height="36" as="geometry"/></mxCell><mxCell id="i1_8" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 13 Dec 2026 · CHG-0001 · initial issue of the B3 room layouts" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="1000" height="16" as="geometry"/></mxCell><mxCell id="i1_9" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#222222;strokeWidth=6;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="140" y="130.0" width="480" height="720" as="geometry"/></mxCell><mxCell id="i1_10" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#cfe8ff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" vertex="1" parent="1"><mxGeometry x="140" y="586.0" width="480" height="264" as="geometry"/></mxCell><mxCell id="i1_11" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffd2d2;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" vertex="1" parent="1"><mxGeometry x="140" y="130.0" width="480" height="264" as="geometry"/></mxCell><mxCell id="i1_12" value="&lt;b&gt;Front (cold side)&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#1f5fa8;" vertex="1" parent="1"><mxGeometry x="332.0" y="748.0" width="200" height="20" as="geometry"/></mxCell><mxCell id="i1_13" value="&lt;b&gt;Rear (warm side)&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#a02020;" vertex="1" parent="1"><mxGeometry x="152.0" y="346.0" width="200" height="20" as="geometry"/></mxCell><mxCell id="i1_14" value="&lt;b&gt;Rack T1&lt;/b&gt;&lt;br&gt;12U&lt;br&gt;FRONT ↓" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=3;fontSize=12;fontColor=#ffffff;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="308.0" y="394.0" width="144" height="192" as="geometry"/></mxCell><mxCell id="i1_15" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="260.0" y="844.0" width="216.0" height="10" as="geometry"/></mxCell><mxCell id="i1_16" value="Door, 0.9 m, opens outward" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="250.0" y="866.0" width="240" height="22" as="geometry"/></mxCell><mxCell id="i1_17" value="" style="endArrow=none;html=1;strokeColor=#888888;strokeWidth=3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="476.0" y="854.0" as="sourcePoint"/><mxPoint x="476.0" y="980.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_18" value="" style="endArrow=none;html=1;strokeColor=#bbbbbb;strokeWidth=1.5;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="260.0" y="854.0" as="sourcePoint"/><mxPoint x="476.0" y="980.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_19" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="596.0" y="468.0" width="24" height="44" as="geometry"/></mxCell><mxCell id="i1_20" value="20 A breaker and outlet" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#7f6000;" vertex="1" parent="1"><mxGeometry x="500.0" y="482.0" width="94" height="28" as="geometry"/></mxCell><mxCell id="i1_21" value="" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="508.0" y="162.00000000000006" width="32" height="32" as="geometry"/></mxCell><mxCell id="i1_22" value="extract fan (high)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#3b78c3;" vertex="1" parent="1"><mxGeometry x="424.0" y="198.00000000000006" width="110" height="16" as="geometry"/></mxCell><mxCell id="i1_23" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="356.0" y="122.0" width="48" height="16" as="geometry"/></mxCell><mxCell id="i1_24" value="riser penetration (1.0, 3.0)&lt;br&gt;F-MDF-T1-01" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#7f6000;" vertex="1" parent="1"><mxGeometry x="250.0" y="86.0" width="260" height="36" as="geometry"/></mxCell><mxCell id="i1_25" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="140.0" y="475.0" width="14" height="30" as="geometry"/></mxCell><mxCell id="i1_26" value="&lt;b&gt;TGB&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#2e7d32;" vertex="1" parent="1"><mxGeometry x="138.0" y="508.0" width="50" height="16" as="geometry"/></mxCell><mxCell id="i1_27" value="" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=10;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="492.0" y="482.0" width="16" height="16" as="geometry"/></mxCell><mxCell id="i1_28" value="smoke det." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="470.0" y="500.0" width="70" height="16" as="geometry"/></mxCell><mxCell id="i1_29" value="" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=9;opacity=60;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="380.0" y="140.0" as="sourcePoint"/><mxPoint x="380.0" y="298.00000000000006" as="targetPoint"/><Array as="points"><mxPoint x="380.0" y="298.00000000000006"/><mxPoint x="680.0" y="298.00000000000006"/></Array></mxGeometry></mxCell><mxCell id="i1_30" value="Basket tray to Lab C (overhead)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#8b5a2b;" vertex="1" parent="1"><mxGeometry x="404.0" y="274.00000000000006" width="200" height="20" as="geometry"/></mxCell><mxCell id="i1_31" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="152.0" y="787.0" width="24" height="30" as="geometry"/></mxCell><mxCell id="i1_32" value="CO2" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#c00000;" vertex="1" parent="1"><mxGeometry x="150.0" y="818.0" width="90" height="16" as="geometry"/></mxCell><mxCell id="i1_33" value="&lt;b&gt;Card reader and CCTV&lt;/b&gt; in the corridor" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="500.0" y="890.0" width="200" height="18" as="geometry"/></mxCell><mxCell id="i1_34" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="140" y="950.0" as="sourcePoint"/><mxPoint x="620.0" y="950.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_35" value="2.0 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="310.0" y="954.0" width="140" height="20" as="geometry"/></mxCell><mxCell id="i1_36" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="690.0" y="130.0" as="sourcePoint"/><mxPoint x="690.0" y="850.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_37" value="3.0 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="696.0" y="480.0" width="60" height="20" as="geometry"/></mxCell><mxCell id="i1_38" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="224.0" y="586.0" as="sourcePoint"/><mxPoint x="224.0" y="850.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_39" value="front 1.10 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="230.0" y="708.0" width="90" height="20" as="geometry"/></mxCell><mxCell id="i1_40" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="224.0" y="130.0" as="sourcePoint"/><mxPoint x="224.0" y="394.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_41" value="rear 1.10 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="230.0" y="251.99999999999994" width="90" height="20" as="geometry"/></mxCell><mxCell id="i1_42" value="" style="endArrow=block;html=1;strokeColor=#333333;strokeWidth=3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="80" y="250" as="sourcePoint"/><mxPoint x="80" y="200" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_43" value="N" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="70" y="174" width="20" height="22" as="geometry"/></mxCell><mxCell id="i1_44" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=6;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="140" y="1000.0" as="sourcePoint"/><mxPoint x="380" y="1000.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_45" value="1 m" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="390" y="990.0" width="120" height="20" as="geometry"/></mxCell><mxCell id="i1_46" value="&lt;b style=&quot;font-size:14px&quot;&gt;Room data&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Space and clearances.&lt;/b&gt; Room 2.0 m × 3.0 m. Rack T1 (12U) at x 0.7 to 1.3 m, y 1.1 to 1.9 m, front facing south. Front and rear clearance 1.10 m.&lt;br&gt;&lt;br&gt;&lt;b&gt;Power.&lt;/b&gt; Dedicated 20 A single-phase circuit and breaker on the east wall (2.0, 1.5). Local rack PDU, no local UPS.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cooling and airflow.&lt;/b&gt; Thermostatically controlled extract fan high on the north-east wall (1.6, 2.8) and a louvred door grille. No air conditioning. Air enters at the front (south), leaves at the rear.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cable pathways.&lt;/b&gt; OM4 backbone fibre enters through the riser penetration on the north wall (1.0, 3.0), directly above IDF-T0. Overhead basket tray to Lab C.&lt;br&gt;&lt;br&gt;&lt;b&gt;Grounding and bonding.&lt;/b&gt; Telecommunications grounding busbar (TGB) on the west wall (0.0, 1.5), bonded to Rack T1 and the riser ground backbone.&lt;br&gt;&lt;br&gt;&lt;b&gt;Safety and security.&lt;/b&gt; CO2 extinguisher, smoke detector, keyed card-access door on the south wall (x 0.5 to 1.4), opens outward, corridor CCTV. No suppression system (extinguisher only). Door is the only exit.&lt;br&gt;&lt;br&gt;&lt;b&gt;Rack contents.&lt;/b&gt; See the B4 rack elevation. Planning: PP-T1-F U12, PP-T1-01 U10, ASW-04 U8; U7 to U1 spare.&lt;br&gt;&lt;br&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="700" y="100" width="920" height="560" as="geometry"/></mxCell><mxCell id="i1_47" value="&lt;b&gt;Legend&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" vertex="1" parent="1"><mxGeometry x="700" y="700" width="330" height="208" as="geometry"/></mxCell><mxCell id="i1_48" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="734" width="34" height="18" as="geometry"/></mxCell><mxCell id="i1_49" value="Rack T1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="732" width="260" height="24" as="geometry"/></mxCell><mxCell id="i1_50" value="" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="720" y="762" width="18" height="18" as="geometry"/></mxCell><mxCell id="i1_51" value="Extract fan" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="760" width="260" height="24" as="geometry"/></mxCell><mxCell id="i1_52" value="" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=6;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="712" y="799" as="sourcePoint"/><mxPoint x="746" y="799" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i1_53" value="Overhead basket tray" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="788" width="260" height="24" as="geometry"/></mxCell><mxCell id="i1_54" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="818" width="34" height="18" as="geometry"/></mxCell><mxCell id="i1_55" value="Breaker / outlet" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="816" width="260" height="24" as="geometry"/></mxCell><mxCell id="i1_56" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="846" width="34" height="18" as="geometry"/></mxCell><mxCell id="i1_57" value="TGB" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="844" width="260" height="24" as="geometry"/></mxCell><mxCell id="i1_58" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="874" width="34" height="18" as="geometry"/></mxCell><mxCell id="i1_59" value="CO2 extinguisher" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="872" width="260" height="24" as="geometry"/></mxCell><mxCell id="i1_60" value="&lt;b&gt;Note.&lt;/b&gt; This is the planning layout, before the Lab D change. The position of the extinguisher, detector and tray exit is an assumption. The as-built layout (sheet 2) marks every difference." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1060" y="700" width="560" height="160" as="geometry"/></mxCell></root></mxGraphModel></diagram><diagram id="7I3xEFufv4zLP23i8Lxt" name="B3-4 IDF-T1 As-Built"><mxGraphModel dx="2479" dy="1169" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="i2_1" value="IDF-T1 (Teaching Block First Floor) Layout, As-Built" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="20" y="10" width="1500" height="42" as="geometry"/></mxCell><mxCell id="i2_2" value="Top-down view, north up, scale 1 m = 240 px. Positions in metres from the SW corner (x east, y north)." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" vertex="1" parent="1"><mxGeometry x="20" y="52" width="1560" height="24" as="geometry"/></mxCell><mxCell id="i2_3" value="&lt;b&gt;Title&lt;/b&gt;: IDF-T1 (Teaching Block First Floor) Layout, As-Built" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="40" y="1078" width="300" height="36" as="geometry"/></mxCell><mxCell id="i2_4" value="&lt;b&gt;Author&lt;/b&gt;: Meshack F. Kimaro" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="340" y="1078" width="260" height="36" as="geometry"/></mxCell><mxCell id="i2_5" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.0" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="40" y="1114" width="150" height="36" as="geometry"/></mxCell><mxCell id="i2_6" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="190" y="1114" width="150" height="36" as="geometry"/></mxCell><mxCell id="i2_7" value="&lt;b&gt;Drawing no.&lt;/b&gt;: B3-4 · Sheet 2 of 2" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="340" y="1114" width="260" height="36" as="geometry"/></mxCell><mxCell id="i2_8" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 13 Dec 2026 · CHG-0001 · initial issue of the B3 room layouts (as-built includes the Lab D items of CHG-0003)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="620" y="1150" width="1000" height="16" as="geometry"/></mxCell><mxCell id="i2_9" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#222222;strokeWidth=6;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="140" y="130.0" width="480" height="720" as="geometry"/></mxCell><mxCell id="i2_10" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#cfe8ff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" vertex="1" parent="1"><mxGeometry x="140" y="586.0" width="480" height="264" as="geometry"/></mxCell><mxCell id="i2_11" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffd2d2;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" vertex="1" parent="1"><mxGeometry x="140" y="130.0" width="480" height="264" as="geometry"/></mxCell><mxCell id="i2_12" value="&lt;b&gt;Front (cold side)&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#1f5fa8;" vertex="1" parent="1"><mxGeometry x="332.0" y="748.0" width="200" height="20" as="geometry"/></mxCell><mxCell id="i2_13" value="&lt;b&gt;Rear (warm side)&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#a02020;" vertex="1" parent="1"><mxGeometry x="152.0" y="346.0" width="200" height="20" as="geometry"/></mxCell><mxCell id="i2_14" value="&lt;b&gt;Rack T1&lt;/b&gt;&lt;br&gt;12U&lt;br&gt;FRONT ↓" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=3;fontSize=12;fontColor=#ffffff;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="308.0" y="394.0" width="144" height="192" as="geometry"/></mxCell><mxCell id="i2_15" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="260.0" y="844.0" width="216.0" height="10" as="geometry"/></mxCell><mxCell id="i2_16" value="Door, 0.9 m, opens outward" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="250.0" y="866.0" width="240" height="22" as="geometry"/></mxCell><mxCell id="i2_17" value="" style="endArrow=none;html=1;strokeColor=#888888;strokeWidth=3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="476.0" y="854.0" as="sourcePoint"/><mxPoint x="476.0" y="980.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_18" value="" style="endArrow=none;html=1;strokeColor=#bbbbbb;strokeWidth=1.5;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="260.0" y="854.0" as="sourcePoint"/><mxPoint x="476.0" y="980.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_19" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="596.0" y="468.0" width="24" height="44" as="geometry"/></mxCell><mxCell id="i2_20" value="20 A breaker and outlet" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#7f6000;" vertex="1" parent="1"><mxGeometry x="500.0" y="482.0" width="94" height="28" as="geometry"/></mxCell><mxCell id="i2_21" value="" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="508.0" y="162.00000000000006" width="32" height="32" as="geometry"/></mxCell><mxCell id="i2_22" value="extract fan (high)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#3b78c3;" vertex="1" parent="1"><mxGeometry x="424.0" y="198.00000000000006" width="110" height="16" as="geometry"/></mxCell><mxCell id="i2_23" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="356.0" y="122.0" width="48" height="16" as="geometry"/></mxCell><mxCell id="i2_24" value="riser penetration (1.0, 3.0)&lt;br&gt;F-MDF-T1-01 and F-MDF-T1-02" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#7f6000;" vertex="1" parent="1"><mxGeometry x="250.0" y="86.0" width="260" height="36" as="geometry"/></mxCell><mxCell id="i2_25" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="140.0" y="475.0" width="14" height="30" as="geometry"/></mxCell><mxCell id="i2_26" value="&lt;b&gt;TGB&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#2e7d32;" vertex="1" parent="1"><mxGeometry x="138.0" y="508.0" width="50" height="16" as="geometry"/></mxCell><mxCell id="i2_27" value="" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=10;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="492.0" y="482.0" width="16" height="16" as="geometry"/></mxCell><mxCell id="i2_28" value="smoke det." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="470.0" y="500.0" width="70" height="16" as="geometry"/></mxCell><mxCell id="i2_29" value="" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=9;opacity=60;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="380.0" y="140.0" as="sourcePoint"/><mxPoint x="380.0" y="298.00000000000006" as="targetPoint"/><Array as="points"><mxPoint x="380.0" y="298.00000000000006"/><mxPoint x="680.0" y="298.00000000000006"/></Array></mxGeometry></mxCell><mxCell id="i2_30" value="Basket tray to Lab C (overhead)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#8b5a2b;" vertex="1" parent="1"><mxGeometry x="404.0" y="274.00000000000006" width="200" height="20" as="geometry"/></mxCell><mxCell id="i2_31" value="" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=9;opacity=60;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="548.0" y="298.00000000000006" as="sourcePoint"/><mxPoint x="548.0" y="610.0" as="targetPoint"/><Array as="points"><mxPoint x="548.0" y="610.0"/><mxPoint x="680.0" y="610.0"/></Array></mxGeometry></mxCell><mxCell id="i2_32" value="Tray branch to Lab D (CHG-0003)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#8b5a2b;" vertex="1" parent="1"><mxGeometry x="440.0" y="616.0" width="160" height="34" as="geometry"/></mxCell><mxCell id="i2_33" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="584.0" y="727.0" width="24" height="30" as="geometry"/></mxCell><mxCell id="i2_34" value="CO2" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#c00000;" vertex="1" parent="1"><mxGeometry x="536.0" y="760.0" width="80" height="16" as="geometry"/></mxCell><mxCell id="i2_35" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#999999;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;dashed=1;" vertex="1" parent="1"><mxGeometry x="152.0" y="787.0" width="24" height="30" as="geometry"/></mxCell><mxCell id="i2_36" value="(was here)" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#999999;" vertex="1" parent="1"><mxGeometry x="150.0" y="818.0" width="90" height="16" as="geometry"/></mxCell><mxCell id="i2_37" value="&lt;b&gt;A&lt;/b&gt;" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ff9900;strokeColor=#cc6600;strokeWidth=2;fontSize=13;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="556.0" y="566.0" width="26" height="26" as="geometry"/></mxCell><mxCell id="i2_38" value="&lt;b&gt;B&lt;/b&gt;" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ff9900;strokeColor=#cc6600;strokeWidth=2;fontSize=13;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="414.0" y="140.0" width="26" height="26" as="geometry"/></mxCell><mxCell id="i2_39" value="&lt;b&gt;C&lt;/b&gt;" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ff9900;strokeColor=#cc6600;strokeWidth=2;fontSize=13;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="548.0" y="708.0" width="26" height="26" as="geometry"/></mxCell><mxCell id="i2_40" value="&lt;b&gt;Card reader and CCTV&lt;/b&gt; in the corridor" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="500.0" y="890.0" width="200" height="18" as="geometry"/></mxCell><mxCell id="i2_41" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="140" y="950.0" as="sourcePoint"/><mxPoint x="620.0" y="950.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_42" value="2.0 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="310.0" y="954.0" width="140" height="20" as="geometry"/></mxCell><mxCell id="i2_43" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="690.0" y="130.0" as="sourcePoint"/><mxPoint x="690.0" y="850.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_44" value="3.0 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="696.0" y="480.0" width="60" height="20" as="geometry"/></mxCell><mxCell id="i2_45" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="224.0" y="586.0" as="sourcePoint"/><mxPoint x="224.0" y="850.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_46" value="front 1.10 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="230.0" y="708.0" width="90" height="20" as="geometry"/></mxCell><mxCell id="i2_47" value="" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="224.0" y="130.0" as="sourcePoint"/><mxPoint x="224.0" y="394.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_48" value="rear 1.10 m" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="230.0" y="251.99999999999994" width="90" height="20" as="geometry"/></mxCell><mxCell id="i2_49" value="" style="endArrow=block;html=1;strokeColor=#333333;strokeWidth=3;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="80" y="250" as="sourcePoint"/><mxPoint x="80" y="200" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_50" value="N" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="70" y="174" width="20" height="22" as="geometry"/></mxCell><mxCell id="i2_51" value="" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=6;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="140" y="1000.0" as="sourcePoint"/><mxPoint x="380" y="1000.0" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_52" value="1 m" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="390" y="990.0" width="120" height="20" as="geometry"/></mxCell><mxCell id="i2_53" value="&lt;b style=&quot;font-size:14px&quot;&gt;Room data&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;Space and clearances.&lt;/b&gt; Room 2.0 m × 3.0 m. Rack T1 (12U) at x 0.7 to 1.3 m, y 1.1 to 1.9 m, front facing south. Front and rear clearance 1.10 m.&lt;br&gt;&lt;br&gt;&lt;b&gt;Power.&lt;/b&gt; Dedicated 20 A single-phase circuit and breaker on the east wall (2.0, 1.5). Local rack PDU, no local UPS.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cooling and airflow.&lt;/b&gt; Thermostatically controlled extract fan high on the north-east wall (1.6, 2.8) and a louvred door grille. No air conditioning. Air enters at the front (south), leaves at the rear.&lt;br&gt;&lt;br&gt;&lt;b&gt;Cable pathways.&lt;/b&gt; OM4 backbone fibre enters through the riser penetration on the north wall (1.0, 3.0), directly above IDF-T0. Overhead basket tray to Lab C. As-built: second fibre F-MDF-T1-02 and a tray branch to Lab D (CHG-0003).&lt;br&gt;&lt;br&gt;&lt;b&gt;Grounding and bonding.&lt;/b&gt; Telecommunications grounding busbar (TGB) on the west wall (0.0, 1.5), bonded to Rack T1 and the riser ground backbone.&lt;br&gt;&lt;br&gt;&lt;b&gt;Safety and security.&lt;/b&gt; CO2 extinguisher, smoke detector, keyed card-access door on the south wall (x 0.5 to 1.4), opens outward, corridor CCTV. No suppression system (extinguisher only). Door is the only exit.&lt;br&gt;&lt;br&gt;&lt;b&gt;Rack contents.&lt;/b&gt; See the B4 rack elevation. As-built: PP-T1-F U12, PP-T1-01 U10, ASW-04 U8, PP-T1-02 U7, ASW-05 U5 (CHG-0003).&lt;br&gt;&lt;br&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="700" y="100" width="920" height="560" as="geometry"/></mxCell><mxCell id="i2_54" value="&lt;b&gt;Legend&lt;/b&gt;" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" vertex="1" parent="1"><mxGeometry x="700" y="700" width="330" height="208" as="geometry"/></mxCell><mxCell id="i2_55" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="734" width="34" height="18" as="geometry"/></mxCell><mxCell id="i2_56" value="Rack T1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="732" width="260" height="24" as="geometry"/></mxCell><mxCell id="i2_57" value="" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="720" y="762" width="18" height="18" as="geometry"/></mxCell><mxCell id="i2_58" value="Extract fan" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="760" width="260" height="24" as="geometry"/></mxCell><mxCell id="i2_59" value="" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=6;dashed=1;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="712" y="799" as="sourcePoint"/><mxPoint x="746" y="799" as="targetPoint"/></mxGeometry></mxCell><mxCell id="i2_60" value="Overhead basket tray" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="788" width="260" height="24" as="geometry"/></mxCell><mxCell id="i2_61" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="818" width="34" height="18" as="geometry"/></mxCell><mxCell id="i2_62" value="Breaker / outlet" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="816" width="260" height="24" as="geometry"/></mxCell><mxCell id="i2_63" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="846" width="34" height="18" as="geometry"/></mxCell><mxCell id="i2_64" value="TGB" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="844" width="260" height="24" as="geometry"/></mxCell><mxCell id="i2_65" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" vertex="1" parent="1"><mxGeometry x="712" y="874" width="34" height="18" as="geometry"/></mxCell><mxCell id="i2_66" value="CO2 extinguisher" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" vertex="1" parent="1"><mxGeometry x="760" y="872" width="260" height="24" as="geometry"/></mxCell><mxCell id="i2_67" value="&lt;b style=&quot;font-size:14px&quot;&gt;Differences from the planning layout&lt;/b&gt; (orange letters; dashed grey shows the old position)&lt;br&gt;&lt;br&gt;&lt;b&gt;A.&lt;/b&gt; Overhead basket tray branch added toward Lab D and exits the east wall at (2.0, 1.0), CHG-0003&lt;br&gt;&lt;b&gt;B.&lt;/b&gt; Second fibre F-MDF-T1-02 added through the riser penetration (1.0, 3.0), CHG-0003&lt;br&gt;&lt;b&gt;C.&lt;/b&gt; CO2 extinguisher moved from beside the door (0.1, 0.2) to the east wall (1.9, 0.45), clear of the door swing&lt;br&gt;&lt;br&gt;&lt;i&gt;Assumption: difference C is a fictional example. A and B are real changes made by CHG-0003. The position of the extinguisher, detector and tray exit is not given in the scenario.&lt;/i&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1060" y="700" width="560" height="260" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="Electron" pages="2">
+  <diagram id="vrBNB4Rjuy3qrb3W4qH4" name="B3-3 IDF-T1 Planning">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="i1_1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="IDF-T1 (Teaching Block First Floor) Layout, Planning" vertex="1">
+          <mxGeometry height="42" width="1500" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="Top-down view, north up, scale 1 m = 240 px. Positions in metres from the SW corner (x east, y north)." vertex="1">
+          <mxGeometry height="24" width="1560" x="20" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Title&lt;/b&gt;: IDF-T1 (Teaching Block First Floor) Layout, Planning" vertex="1">
+          <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Author: Goodluck S. Gombania&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.0" vertex="1">
+          <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
+          <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_7" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: B3-3 · Sheet 1 of 2" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_8" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 13 Dec 2026 · CHG-0001 · initial issue of the B3 room layouts" vertex="1">
+          <mxGeometry height="16" width="1000" x="620" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_9" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#222222;strokeWidth=6;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="720" width="480" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_10" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#cfe8ff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" value="" vertex="1">
+          <mxGeometry height="264" width="480" x="140" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_11" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffd2d2;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" value="" vertex="1">
+          <mxGeometry height="264" width="480" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_12" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#1f5fa8;" value="&lt;b&gt;Front (cold side)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="332" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_13" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#a02020;" value="&lt;b&gt;Rear (warm side)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="152" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_14" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=3;fontSize=12;fontColor=#ffffff;verticalAlign=middle;" value="&lt;b&gt;Rack T1&lt;/b&gt;&lt;br&gt;12U&lt;br&gt;FRONT ↓" vertex="1">
+          <mxGeometry height="192" width="144" x="308" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_15" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="10" width="216" x="260" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_16" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="Door, 0.9 m, opens outward" vertex="1">
+          <mxGeometry height="22" width="240" x="250" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_17" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#888888;strokeWidth=3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="854" as="sourcePoint" />
+            <mxPoint x="476" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_18" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#bbbbbb;strokeWidth=1.5;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="854" as="sourcePoint" />
+            <mxPoint x="476" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_19" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="44" width="24" x="596" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_20" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#7f6000;" value="20 A breaker and outlet" vertex="1">
+          <mxGeometry height="28" width="94" x="500" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_21" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" value="" vertex="1">
+          <mxGeometry height="32" width="32" x="508" y="162.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_22" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#3b78c3;" value="extract fan (high)" vertex="1">
+          <mxGeometry height="16" width="110" x="424" y="198.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_23" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="16" width="48" x="356" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_24" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#7f6000;" value="riser penetration (1.0, 3.0)&lt;br&gt;F-MDF-T1-01" vertex="1">
+          <mxGeometry height="36" width="260" x="250" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_25" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="30" width="14" x="140" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_26" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#2e7d32;" value="&lt;b&gt;TGB&lt;/b&gt;" vertex="1">
+          <mxGeometry height="16" width="50" x="138" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_27" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=10;fontColor=#111111;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="492" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_28" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#333333;" value="smoke det." vertex="1">
+          <mxGeometry height="16" width="70" x="470" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_29" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=9;opacity=60;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="298.00000000000006" />
+              <mxPoint x="680" y="298.00000000000006" />
+            </Array>
+            <mxPoint x="380" y="140" as="sourcePoint" />
+            <mxPoint x="380" y="298.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_30" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#8b5a2b;" value="Basket tray to Lab C (overhead)" vertex="1">
+          <mxGeometry height="20" width="200" x="404" y="274.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_31" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="30" width="24" x="152" y="787" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_32" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#c00000;" value="CO2" vertex="1">
+          <mxGeometry height="16" width="90" x="150" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_33" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#333333;" value="&lt;b&gt;Card reader and CCTV&lt;/b&gt; in the corridor" vertex="1">
+          <mxGeometry height="18" width="200" x="500" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_34" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="950" as="sourcePoint" />
+            <mxPoint x="620" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_35" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="2.0 m" vertex="1">
+          <mxGeometry height="20" width="140" x="310" y="954" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_36" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="130" as="sourcePoint" />
+            <mxPoint x="690" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_37" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="3.0 m" vertex="1">
+          <mxGeometry height="20" width="60" x="696" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_38" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="224" y="586" as="sourcePoint" />
+            <mxPoint x="224" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_39" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="front 1.10 m" vertex="1">
+          <mxGeometry height="20" width="90" x="230" y="708" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_40" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="224" y="130" as="sourcePoint" />
+            <mxPoint x="224" y="394" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_41" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="rear 1.10 m" vertex="1">
+          <mxGeometry height="20" width="90" x="230" y="251.99999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_42" edge="1" parent="1" style="endArrow=block;html=1;strokeColor=#333333;strokeWidth=3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="250" as="sourcePoint" />
+            <mxPoint x="80" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_43" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontColor=#333333;" value="N" vertex="1">
+          <mxGeometry height="22" width="20" x="70" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_44" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=6;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="1000" as="sourcePoint" />
+            <mxPoint x="380" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_45" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#000000;" value="1 m" vertex="1">
+          <mxGeometry height="20" width="120" x="390" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_46" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" value="&lt;b style=&quot;font-size:14px&quot;&gt;Room data&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;S&lt;font style=&quot;font-size: 16px;&quot;&gt;pace and clearances. Room 2.0 m × 3.0 m. Rack T1 (12U) at x 0.7 to 1.3 m, y 1.1 to 1.9 m, front facing south. Front and rear clearance 1.10 m.&lt;br&gt;&lt;br&gt;Power. Dedicated 20 A single-phase circuit and breaker on the east wall (2.0, 1.5). Local rack PDU, no local UPS.&lt;br&gt;&lt;br&gt;Cooling and airflow. Thermostatically controlled extract fan high on the north-east wall (1.6, 2.8) and a louvred door grille. No air conditioning. Air enters at the front (south), leaves at the rear.&lt;br&gt;&lt;br&gt;Cable pathways. OM4 backbone fibre enters through the riser penetration on the north wall (1.0, 3.0), directly above IDF-T0. Overhead basket tray to Lab C.&lt;br&gt;&lt;br&gt;Grounding and bonding. Telecommunications grounding busbar (TGB) on the west wall (0.0, 1.5), bonded to Rack T1 and the riser ground backbone.&lt;br&gt;&lt;br&gt;Safety and security. CO2 extinguisher, smoke detector, keyed card-access door on the south wall (x 0.5 to 1.4), opens outward, corridor CCTV. No suppression system (extinguisher only). Door is the only exit.&lt;br&gt;&lt;br&gt;Rack contents. See the B4 rack elevation. Planning: PP-T1-F U12, PP-T1-01 U10, ASW-04 U8; U7 to U1 spare.&lt;br&gt;&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="560" width="920" x="700" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_47" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="208" width="330" x="700" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_48" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_49" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="Rack T1" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="732" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_50" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" value="" vertex="1">
+          <mxGeometry height="18" width="18" x="720" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_51" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="Extract fan" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_52" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=6;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="712" y="799" as="sourcePoint" />
+            <mxPoint x="746" y="799" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i1_53" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="Overhead basket tray" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_54" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_55" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="Breaker / outlet" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_56" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="846" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_57" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="TGB" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_58" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_59" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="CO2 extinguisher" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="i1_60" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Note. This is the planning layout, before the Lab D change. The position of the extinguisher, detector and tray exit is an assumption. The as-built layout (sheet 2) marks every difference.&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="160" width="560" x="1060" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7I3xEFufv4zLP23i8Lxt" name="B3-4 IDF-T1 As-Built">
+    <mxGraphModel dx="2520" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="i2_1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=28;fontColor=#000000;fontStyle=1;" value="IDF-T1 (Teaching Block First Floor) Layout, As-Built" vertex="1">
+          <mxGeometry height="42" width="1500" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#555555;fontStyle=2;" value="Top-down view, north up, scale 1 m = 240 px. Positions in metres from the SW corner (x east, y north)." vertex="1">
+          <mxGeometry height="24" width="1560" x="20" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Title: IDF-T1 (Teaching Block First Floor) Layout, As-Built&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="300" x="40" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Author: Goodluck S. Gombnania&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Revision number&lt;/b&gt;: 1.0" vertex="1">
+          <mxGeometry height="36" width="150" x="40" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_6" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Date of last update&lt;/b&gt;: 13 Dec 2026" vertex="1">
+          <mxGeometry height="36" width="150" x="190" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_7" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=2;align=left;verticalAlign=middle;spacingLeft=8;fontSize=13;fontColor=#111111;" value="&lt;b&gt;Drawing no.&lt;/b&gt;: B3-4 · Sheet 2 of 2" vertex="1">
+          <mxGeometry height="36" width="260" x="340" y="1114" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_8" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="&lt;b&gt;Revision history:&lt;/b&gt; 1.0 · 13 Dec 2026 · CHG-0001 · initial issue of the B3 room layouts (as-built includes the Lab D items of CHG-0003)" vertex="1">
+          <mxGeometry height="16" width="1000" x="620" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_9" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#222222;strokeWidth=6;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="720" width="480" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_10" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#cfe8ff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" value="" vertex="1">
+          <mxGeometry height="264" width="480" x="140" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_11" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffd2d2;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;fillOpacity=40;" value="" vertex="1">
+          <mxGeometry height="264" width="480" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_12" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#1f5fa8;" value="&lt;b&gt;Front (cold side)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="332" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_13" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#a02020;" value="&lt;b&gt;Rear (warm side)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="152" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_14" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=3;fontSize=12;fontColor=#ffffff;verticalAlign=middle;" value="&lt;b&gt;Rack T1&lt;/b&gt;&lt;br&gt;12U&lt;br&gt;FRONT ↓" vertex="1">
+          <mxGeometry height="192" width="144" x="308" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_15" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=none;strokeWidth=0;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="10" width="216" x="260" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_16" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="Door, 0.9 m, opens outward" vertex="1">
+          <mxGeometry height="22" width="240" x="250" y="866" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_17" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#888888;strokeWidth=3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="476" y="854" as="sourcePoint" />
+            <mxPoint x="476" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_18" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#bbbbbb;strokeWidth=1.5;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="854" as="sourcePoint" />
+            <mxPoint x="476" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_19" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="44" width="24" x="596" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_20" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#7f6000;" value="20 A breaker and outlet" vertex="1">
+          <mxGeometry height="28" width="94" x="500" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_21" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" value="" vertex="1">
+          <mxGeometry height="32" width="32" x="508" y="162.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_22" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#3b78c3;" value="extract fan (high)" vertex="1">
+          <mxGeometry height="16" width="110" x="424" y="198.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_23" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="16" width="48" x="356" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_24" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#7f6000;" value="riser penetration (1.0, 3.0)&lt;br&gt;F-MDF-T1-01 and F-MDF-T1-02" vertex="1">
+          <mxGeometry height="36" width="260" x="250" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_25" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="30" width="14" x="140" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_26" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#2e7d32;" value="&lt;b&gt;TGB&lt;/b&gt;" vertex="1">
+          <mxGeometry height="16" width="50" x="138" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_27" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=10;fontColor=#111111;" value="" vertex="1">
+          <mxGeometry height="16" width="16" x="492" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_28" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#333333;" value="smoke det." vertex="1">
+          <mxGeometry height="16" width="70" x="470" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_29" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=9;opacity=60;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="298.00000000000006" />
+              <mxPoint x="680" y="298.00000000000006" />
+            </Array>
+            <mxPoint x="380" y="140" as="sourcePoint" />
+            <mxPoint x="380" y="298.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_30" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#8b5a2b;" value="Basket tray to Lab C (overhead)" vertex="1">
+          <mxGeometry height="20" width="200" x="404" y="274.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_31" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=9;opacity=60;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="548" y="610" />
+              <mxPoint x="680" y="610" />
+            </Array>
+            <mxPoint x="548" y="298.00000000000006" as="sourcePoint" />
+            <mxPoint x="548" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_32" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#8b5a2b;" value="Tray branch to Lab D (CHG-0003)" vertex="1">
+          <mxGeometry height="34" width="160" x="440" y="616" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_33" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="30" width="24" x="584" y="727" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_34" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#c00000;" value="CO2" vertex="1">
+          <mxGeometry height="16" width="80" x="536" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_35" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#999999;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;dashed=1;" value="" vertex="1">
+          <mxGeometry height="30" width="24" x="152" y="787" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_36" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=9;fontColor=#999999;" value="(was here)" vertex="1">
+          <mxGeometry height="16" width="90" x="150" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_37" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ff9900;strokeColor=#cc6600;strokeWidth=2;fontSize=13;fontColor=#ffffff;" value="&lt;b&gt;A&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="26" x="556" y="566" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_38" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ff9900;strokeColor=#cc6600;strokeWidth=2;fontSize=13;fontColor=#ffffff;" value="&lt;b&gt;B&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="26" x="414" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_39" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ff9900;strokeColor=#cc6600;strokeWidth=2;fontSize=13;fontColor=#ffffff;" value="&lt;b&gt;C&lt;/b&gt;" vertex="1">
+          <mxGeometry height="26" width="26" x="548" y="708" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_40" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=10;fontColor=#333333;" value="&lt;b&gt;Card reader and CCTV&lt;/b&gt; in the corridor" vertex="1">
+          <mxGeometry height="18" width="200" x="500" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_41" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="950" as="sourcePoint" />
+            <mxPoint x="620" y="950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_42" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="2.0 m" vertex="1">
+          <mxGeometry height="20" width="140" x="310" y="954" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_43" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="130" as="sourcePoint" />
+            <mxPoint x="690" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_44" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="3.0 m" vertex="1">
+          <mxGeometry height="20" width="60" x="696" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_45" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="224" y="586" as="sourcePoint" />
+            <mxPoint x="224" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_46" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="front 1.10 m" vertex="1">
+          <mxGeometry height="20" width="90" x="230" y="708" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_47" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#555555;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="224" y="130" as="sourcePoint" />
+            <mxPoint x="224" y="394" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_48" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="rear 1.10 m" vertex="1">
+          <mxGeometry height="20" width="90" x="230" y="251.99999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_49" edge="1" parent="1" style="endArrow=block;html=1;strokeColor=#333333;strokeWidth=3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="250" as="sourcePoint" />
+            <mxPoint x="80" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_50" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;fontColor=#333333;" value="N" vertex="1">
+          <mxGeometry height="22" width="20" x="70" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_51" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=6;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="1000" as="sourcePoint" />
+            <mxPoint x="380" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_52" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#000000;" value="1 m" vertex="1">
+          <mxGeometry height="20" width="120" x="390" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_53" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Room data&lt;br&gt;&lt;br&gt;Space and clearances. Room 2.0 m × 3.0 m. Rack T1 (12U) at x 0.7 to 1.3 m, y 1.1 to 1.9 m, front facing south. Front and rear clearance 1.10 m.&lt;br&gt;&lt;br&gt;Power. Dedicated 20 A single-phase circuit and breaker on the east wall (2.0, 1.5). Local rack PDU, no local UPS.&lt;br&gt;&lt;br&gt;Cooling and airflow. Thermostatically controlled extract fan high on the north-east wall (1.6, 2.8) and a louvred door grille. No air conditioning. Air enters at the front (south), leaves at the rear.&lt;br&gt;&lt;br&gt;Cable pathways. OM4 backbone fibre enters through the riser penetration on the north wall (1.0, 3.0), directly above IDF-T0. Overhead basket tray to Lab C. As-built: second fibre F-MDF-T1-02 and a tray branch to Lab D (CHG-0003).&lt;br&gt;&lt;br&gt;Grounding and bonding. Telecommunications grounding busbar (TGB) on the west wall (0.0, 1.5), bonded to Rack T1 and the riser ground backbone.&lt;br&gt;&lt;br&gt;Safety and security. CO2 extinguisher, smoke detector, keyed card-access door on the south wall (x 0.5 to 1.4), opens outward, corridor CCTV. No suppression system (extinguisher only). Door is the only exit.&lt;br&gt;&lt;br&gt;Rack contents. See the B4 rack elevation. As-built: PP-T1-F U12, PP-T1-01 U10, ASW-04 U8, PP-T1-02 U7, ASW-05 U5 (CHG-0003).&lt;br&gt;&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="560" width="920" x="700" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_54" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#333333;strokeWidth=2;fontSize=14;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;" value="&lt;b&gt;Legend&lt;/b&gt;" vertex="1">
+          <mxGeometry height="208" width="330" x="700" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_55" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#555555;strokeColor=#222222;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="734" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_56" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Rack T1&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="732" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_57" parent="1" style="ellipse;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#3b78c3;strokeWidth=2;fontSize=10;fontColor=#111111;" value="" vertex="1">
+          <mxGeometry height="18" width="18" x="720" y="762" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_58" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Extract fan&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_59" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#8b5a2b;strokeWidth=6;dashed=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="712" y="799" as="sourcePoint" />
+            <mxPoint x="746" y="799" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i2_60" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Overhead basket tray&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="788" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_61" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffe699;strokeColor=#bf9000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_62" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Breaker / outlet&lt;/font&gt;" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="816" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_63" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#92d050;strokeColor=#2e7d32;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="846" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_64" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;TGB&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_65" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ff9999;strokeColor=#c00000;strokeWidth=2;fontSize=11;fontColor=#111111;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="18" width="34" x="712" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_66" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;fontColor=#111111;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;CO2 extinguisher&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="24" width="260" x="760" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="i2_67" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#222222;" value="&lt;b&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Differences from the planning layout (orange letters; dashed grey shows the old position)&lt;br&gt;&lt;br&gt;A. Overhead basket tray branch added toward Lab D and exits the east wall at (2.0, 1.0), CHG-0003&lt;br&gt;B. Second fibre F-MDF-T1-02 added through the riser penetration (1.0, 3.0), CHG-0003&lt;br&gt;C. CO2 extinguisher moved from beside the door (0.1, 0.2) to the east wall (1.9, 0.45), clear of the door swing&lt;br&gt;&lt;br&gt;&lt;i style=&quot;&quot;&gt;Assumption: difference C is a fictional example. A and B are real changes made by CHG-0003. The position of the extinguisher, detector and tray exit is not given in the scenario.&lt;/i&gt;&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="260" width="560" x="1060" y="700" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
